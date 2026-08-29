@@ -1,0 +1,414 @@
+# Template:
+#   subtype: True
+#   deps: None
+#   fields:
+#     field:
+#       description:
+#       type:
+#       sql_flags:
+
+Vendor:
+  subtype: True
+  deps: None
+  fields:
+    vendor_id:
+      description: "Vendor id (Vendor number) is unique identifier for vendor.  If there is no vendor id then null"
+      type: str
+      sql_flags:
+        nullable: True
+    name:
+      description: "Vendor name"
+      type: str
+      sql_flags:
+        nullable: True
+
+Client:
+  subtype: True
+  deps: None
+  fields:
+    client_id:
+      description: "client/customer id (client/customer number) is unique identifier for client. If there is no client id then null"
+      type: str
+      sql_flags:
+        nullable: True
+    name:
+      description: "client name"
+      type: str
+      sql_flags:
+        nullable: True
+
+Item:
+  subtype: True
+  deps: None
+  fields:
+    item_no:
+      description: "ID or code of item"
+      type: str
+      sql_flags:
+        nullable: True
+    item_name:
+      description: ""
+      type: str
+      sql_flags:
+        nullable: True
+
+    item_desc:
+      type: str
+      description: "Description for item"
+      sql_flags:
+        nullable: True
+
+    item_qty:
+      type: float
+      description: "Number of items in the order/invoice"
+      sql_flags:
+        nullable: True
+
+    item_unit:
+      type: str
+      description: "Unit of item"
+      sql_flags:
+        nullable: True
+
+    unit_item_price:
+      type: str
+      description: >
+        Original unit price of the item — this is the base price **per unit** 
+        before any discounts, taxes, service charges, delivery fees, surcharges, or VAT.
+        It must reflect the true price per unit of the item or service **as listed before any adjustments**.
+        Do not extract prices that include tax, discount, or extra charges.
+      sql_flags:
+        nullable: True
+
+Tax:
+  subtype: True
+  deps: None
+  fields:
+    tax_type:
+      description: ""
+      type: str
+      sql_flags:
+        nullable: True
+
+    tax_amount:
+      description: "Tax amount. Use a plain number if it adds to the invoice total (e.g. 20000) or prefix with '-' if it decreases the total (e.g. -20000)."
+      type: str
+      sql_flags:
+        nullable: True
+
+OtherCost:
+  subtype: True
+  deps: None
+  fields:
+    other_cost_type:
+      description: ""
+      type: str
+      sql_flags:
+        nullable: True
+
+    other_cost_amount:
+      description: "Amount for the additional charge. Use a positive number if it increases the invoice total or prefix with '-' when it reduces the total."
+      type: str
+      sql_flags:
+        nullable: True
+
+BankTransaction:
+  subtype: True
+  deps: None
+  fields:
+    date:
+      type: datetime
+      description: "Date the transaction was posted"
+      sql_flags:
+        nullable: True
+
+    description:
+      type: str
+      description: "Transaction description or merchant name"
+      sql_flags:
+        nullable: True
+
+    reference_number:
+      type: str
+      description: "Transaction reference number"
+      sql_flags:
+        nullable: True
+
+    debit:
+      type: float
+      description: "Amount withdrawn, if any"
+      sql_flags:
+        nullable: True
+
+    credit:
+      type: float
+      description: "Amount deposited, if any"
+      sql_flags:
+        nullable: True
+
+    balance:
+      type: float
+      description: "Balance after this transaction"
+      sql_flags:
+        nullable: True
+
+BankStatement:
+  subtype: False
+  deps: [BankTransaction]
+  fields:
+    account_holder:
+      type: str
+      description: "Account holder name"
+      sql_flags:
+        nullable: True
+
+    account_number:
+      type: str
+      description: "Account number"
+      sql_flags:
+        nullable: True
+
+    account_type:
+      type: str
+      description: "Type of account"
+      sql_flags:
+        nullable: True
+
+    statement_period_start:
+      type: datetime
+      description: "Start of statement period"
+      sql_flags:
+        nullable: True
+
+    statement_period_end:
+      type: datetime
+      description: "End of statement period"
+      sql_flags:
+        nullable: True
+
+    opening_balance:
+      type: float
+      description: "Opening balance"
+      sql_flags:
+        nullable: True
+
+    closing_balance:
+      type: float
+      description: "Closing balance"
+      sql_flags:
+        nullable: True
+
+    transactions:
+      type: list[BankTransaction]
+      description: "List of transactions"
+      sql_flags:
+        nullable: True
+
+    currency:
+      type: str
+      description: "Currency used"
+      sql_flags:
+        nullable: True
+        default: "USD"
+
+SalesInvoice:
+  subtype: False
+  deps: [Item, Tax, OtherCost]
+  doc: |
+    A SalesInvoice represents a transaction where your firm is selling goods or services to another company (the client).
+
+    To determine whether this is a SalesInvoice:
+    - Compare all company names in the invoice with your own firm.
+    - If your firm appears as the **sender** or **issuer**, then it's a SalesInvoice.
+
+    Assume your firm is issuing the invoice and expecting payment. Classify as SalesInvoice only if this is logically valid.
+
+    This model follows the standard business context in **Indonesia**, where Sales Invoices (Faktur Penjualan) are 
+    commonly issued for both domestic and international clients. Prices are usually listed in **Rupiah (IDR)**, 
+    and taxes such as **PPN (Value-Added Tax)** may apply according to Indonesian accounting practices.
+  fields:
+    client_name:
+      type: Client
+      description: "Name of the client the invoice is targeted to (Sales Invoice is issued by the firm you are working with itself). SalesInvoice means that the firm you are wroking with is creating the invoice (from YOUR FIRM to CLIENT)."
+      sql_flags:
+        nullable: True
+
+    invoice_number:
+      type: str
+      description: "Invoice number of the invoice"
+      sql_flags:
+        nullable: True
+        unique: False
+
+    invoice_date:
+      type: datetime
+      description: "Issuing date of invoice"
+      sql_flags:
+        nullable: True
+
+    due_date:
+      type: datetime
+      description: "Due date of invoice"
+      sql_flags:
+        nullable: True
+
+    items:
+      type: list[Item]
+      description: "List of items in the invoice (only items are allowed)"
+      sql_flags:
+        nullable: True
+
+    tax:
+      type: list[Tax]
+      description: "List of tax items applicable in Indonesia, example: VAT, PPH 23, etc."
+      sql_flags:
+        nullable: True
+
+    other_costs:
+      type: list[OtherCost]
+      description: >
+        List of additional charges that are strictly not part of item price, tax, or **any form of discount**.
+        These are **non-discount** extra costs that still need to be included in the total invoice value. 
+        Examples include shipping fees, handling fees, insurance costs, fuel surcharge, administrative fees, 
+        and other miscellaneous service charges. 
+
+        IMPORTANT: Do NOT include any form of discount in this list — including dynamic discounts, 
+        volume discounts, promotional deductions, or any cost item that reduces the total invoice amount.
+        Only include costs that represent actual additional expenses added on top of the item price.
+      sql_flags:
+        nullable: True
+
+    is_vat:
+      type: bool
+      description: "Flag if the invoice includes PPN/VAT"
+      sql_flags:
+        nullable: True
+        default: False
+
+    total_invoice:
+      type: str
+      description: "Total invoiced amount"
+      sql_flags:
+        nullable: True
+
+    currency:
+      type: str
+      description: "Currency used"
+      sql_flags:
+        nullable: True
+        default: "USD"
+
+    payment_status:
+      type: str
+      description: "Fill with 'NOT_PAID'"
+      sql_flags:
+        nullable: True
+        default: "NOT_PAID"
+
+    discount:
+      type: str
+      description: "Total all discounts in the document. If the discount is per item, then add up all the discounts."
+      sql_flags:
+        nullable: True
+        default: "0.0"
+
+PurchaseInvoice:
+  subtype: False
+  deps: [Item, Tax, OtherCost]
+  doc: |
+    A PurchaseInvoice represents a transaction where your firm is buying goods or services from another company (the vendor).
+
+    To determine whether this is a PurchaseInvoice:
+    - Compare all company names in the invoice with your own firm.
+    - If your firm appears as the **recipient** or **payer**, then it's a PurchaseInvoice.
+
+    Assume your firm is paying for the invoice. Classify as PurchaseInvoice only if this is logically valid.
+
+    This model follows standard business practices in **Indonesia**, where Purchase Invoices (Faktur Pembelian)
+    are used to document expenses for goods and services acquired. Amounts are typically in **Rupiah (IDR)**,
+    and may include **PPN (Value-Added Tax)** in compliance with Indonesian tax regulations.
+  fields:
+    firms_name:
+      type: Vendor
+      description: "Name of the firm that issued the invoice (Vendor), for PurchaseInvoice, this cannot be your firm because this is vendor firm. PurchaseInvoice means that the firm you are working with is paying to the firm that issued the invoice (INVOICE FROM ISSUING FIRM TO YOUR FIRM)."
+      sql_flags:
+        nullable: True
+
+    invoice_number:
+      type: str
+      description: "Invoice number of the invoice"
+      sql_flags:
+        nullable: True
+        unique: False
+
+    invoice_date:
+      type: datetime
+      description: "Issuing date of invoice"
+      sql_flags:
+        nullable: True
+
+    due_date:
+      type: datetime
+      description: "Due date of invoice"
+      sql_flags:
+        nullable: True
+
+    items:
+      type: list[Item]
+      description: "List of items in the invoice (only items are allowed)"
+      sql_flags:
+        nullable: True
+
+    tax:
+      type: list[Tax]
+      description: "List of tax items applicable in Indonesia, example: VAT, PPH 23, etc."
+      sql_flags:
+        nullable: True
+
+    other_costs:
+      type: list[OtherCost]
+      description: >
+        List of additional charges that are strictly not part of item price, tax, or **any form of discount**.
+        These are **non-discount** extra costs that still need to be included in the total invoice value. 
+        Examples include shipping fees, handling fees, insurance costs, fuel surcharge, administrative fees, 
+        and other miscellaneous service charges. 
+
+        IMPORTANT: Do NOT include any form of discount in this list — including dynamic discounts, 
+        volume discounts, promotional deductions, or any cost item that reduces the total invoice amount.
+        Only include costs that represent actual additional expenses added on top of the item price.
+      sql_flags:
+        nullable: True
+
+    is_vat:
+      type: bool
+      description: "Flag if the invoice includes PPN/VAT"
+      sql_flags:
+        nullable: True
+        default: False
+
+    total_invoice:
+      type: str
+      description: "Total invoiced amount"
+      sql_flags:
+        nullable: True
+
+    currency:
+      type: str
+      description: "Currency used"
+      sql_flags:
+        nullable: True
+        default: "USD"
+
+    payment_status:
+      type: str
+      description: "Fill with 'NOT_PAID'"
+      sql_flags:
+        nullable: True
+        default: "NOT_PAID"
+
+    discount:
+      type: str
+      description: "Total all discounts in the document. If the discount is per item, then add up all the discounts."
+      sql_flags:
+        nullable: True
+        default: "0.0"

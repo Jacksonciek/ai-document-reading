@@ -1,0 +1,950 @@
+[
+    {
+        "status": "completed",
+        "id": "fb6e020c-7897-4dfa-96d0-6d799db437f3",
+        "created_at": "2025-05-01T10:00:00Z",
+        "updated_at": "2025-05-01T12:00:00Z",
+        "deleted_at": null,
+        "class_type": "BNK",
+        "cloud_url": "https://res.cloudinary.com/demo/image/upload/v1/file1.png",
+        "account_holder": "Jane Smith",
+        "account_number": "3159139702",
+        "account_type": "Savings",
+        "statement_period_start": "2025-04-01T00:00:00Z",
+        "statement_period_end": "2025-04-30T00:00:00Z",
+        "opening_balance": 823.48,
+        "closing_balance": 788.75,
+        "payment_method": null,
+        "transactions": [
+            {
+                "date": "2025-04-01T00:00:00Z",
+                "description": "Opening Balance",
+                "reference_number": null,
+                "debit": null,
+                "credit": null,
+                "balance": 823.48
+            },
+            {
+                "date": "2025-04-16T00:00:00Z",
+                "description": "Mobile Payment \u2013 RideShare App",
+                "reference_number": "TX9140",
+                "debit": 112.54,
+                "credit": null,
+                "balance": 710.94
+            },
+            {
+                "date": "2025-04-10T00:00:00Z",
+                "description": "Utility Bill \u2013 City Electricity",
+                "reference_number": "TX1010",
+                "debit": null,
+                "credit": 497.13,
+                "balance": 1208.07
+            },
+            {
+                "date": "2025-04-06T00:00:00Z",
+                "description": "Mobile Payment \u2013 RideShare App",
+                "reference_number": "TX4882",
+                "debit": 419.32,
+                "credit": null,
+                "balance": 788.75
+            }
+        ],
+        "currency": "USD"
+    },
+    {
+        "status": "pending",
+        "id": "bdd89a8c-96a6-4fae-82f9-110dc347225e",
+        "created_at": "2025-05-02T10:00:00Z",
+        "updated_at": "2025-05-02T12:00:00Z",
+        "deleted_at": null,
+        "class_type": "BNK",
+        "cloud_url": "https://res.cloudinary.com/demo/image/upload/v1/file2.png",
+        "account_holder": "Emily Davis",
+        "account_number": "3175153984",
+        "account_type": "Savings",
+        "statement_period_start": "2025-04-01T00:00:00Z",
+        "statement_period_end": "2025-04-30T00:00:00Z",
+        "opening_balance": 3661.19,
+        "closing_balance": 3354.31,
+        "payment_method": null,
+        "transactions": [
+            {
+                "date": "2025-04-01T00:00:00Z",
+                "description": "Opening Balance",
+                "reference_number": null,
+                "debit": null,
+                "credit": null,
+                "balance": 3661.19
+            },
+            {
+                "date": "2025-04-07T00:00:00Z",
+                "description": "Online Shopping",
+                "reference_number": "TX9635",
+                "debit": null,
+                "credit": 70.08,
+                "balance": 3731.27
+            },
+            {
+                "date": "2025-04-15T00:00:00Z",
+                "description": "Refund \u2013 Online Retailer",
+                "reference_number": "TX3897",
+                "debit": 402.67,
+                "credit": null,
+                "balance": 3328.6
+            },
+            {
+                "date": "2025-04-23T00:00:00Z",
+                "description": "Restaurant \u2013 The Italian Place",
+                "reference_number": "TX1825",
+                "debit": null,
+                "credit": 254.18,
+                "balance": 3582.78
+            },
+            {
+                "date": "2025-04-26T00:00:00Z",
+                "description": "ATM Withdrawal",
+                "reference_number": "TX5139",
+                "debit": 388.79,
+                "credit": null,
+                "balance": 3193.99
+            },
+            {
+                "date": "2025-04-17T00:00:00Z",
+                "description": "Grocery Store \u2013 FreshMart",
+                "reference_number": "TX2153",
+                "debit": null,
+                "credit": 160.32,
+                "balance": 3354.31
+            }
+        ],
+        "currency": "USD"
+    },
+    {
+        "status": "completed",
+        "id": "588a75f0-edf5-4925-b042-c0647645fedc",
+        "created_at": "2025-05-03T10:00:00Z",
+        "updated_at": "2025-05-03T12:00:00Z",
+        "deleted_at": null,
+        "class_type": "BNK",
+        "cloud_url": "https://res.cloudinary.com/demo/image/upload/v1/file3.png",
+        "account_holder": "Jane Smith",
+        "account_number": "8526453526",
+        "account_type": "Checking",
+        "statement_period_start": "2025-04-01T00:00:00Z",
+        "statement_period_end": "2025-04-30T00:00:00Z",
+        "opening_balance": 4090.85,
+        "closing_balance": 3919.0,
+        "payment_method": "Debit",
+        "transactions": [
+            {
+                "date": "2025-04-01T00:00:00Z",
+                "description": "Opening Balance",
+                "reference_number": null,
+                "debit": null,
+                "credit": null,
+                "balance": 4090.85
+            },
+            {
+                "date": "2025-04-12T00:00:00Z",
+                "description": "Online Shopping",
+                "reference_number": "TX9722",
+                "debit": null,
+                "credit": 273.0,
+                "balance": 4363.85
+            },
+            {
+                "date": "2025-04-23T00:00:00Z",
+                "description": "Refund \u2013 Online Retailer",
+                "reference_number": "TX4162",
+                "debit": 33.15,
+                "credit": null,
+                "balance": 4330.7
+            },
+            {
+                "date": "2025-04-14T00:00:00Z",
+                "description": "Transfer to Savings Account",
+                "reference_number": "TX5045",
+                "debit": 42.8,
+                "credit": null,
+                "balance": 4287.9
+            },
+            {
+                "date": "2025-04-05T00:00:00Z",
+                "description": "ATM Withdrawal",
+                "reference_number": "TX6757",
+                "debit": 388.33,
+                "credit": null,
+                "balance": 3899.57
+            },
+            {
+                "date": "2025-04-01T00:00:00Z",
+                "description": "Restaurant \u2013 The Italian Place",
+                "reference_number": "TX1267",
+                "debit": null,
+                "credit": 19.43,
+                "balance": 3919.0
+            }
+        ],
+        "currency": "USD"
+    },
+    {
+        "status": "pending",
+        "id": "1d53108a-6f6d-47ee-8eb3-8436fbb41cfd",
+        "created_at": "2025-05-04T10:00:00Z",
+        "updated_at": "2025-05-04T12:00:00Z",
+        "deleted_at": null,
+        "class_type": "CRD",
+        "cloud_url": "https://res.cloudinary.com/demo/image/upload/v1/file4.png",
+        "account_holder": "Emily Davis",
+        "account_number": "9088059577",
+        "account_type": "Checking",
+        "statement_period_start": "2025-04-01T00:00:00Z",
+        "statement_period_end": "2025-04-30T00:00:00Z",
+        "opening_balance": 2722.45,
+        "closing_balance": 2158.03,
+        "payment_method": null,
+        "transactions": [
+            {
+                "date": "2025-04-01T00:00:00Z",
+                "description": "Opening Balance",
+                "reference_number": null,
+                "debit": null,
+                "credit": null,
+                "balance": 2722.45
+            },
+            {
+                "date": "2025-04-09T00:00:00Z",
+                "description": "Mobile Payment \u2013 RideShare App",
+                "reference_number": "TX9701",
+                "debit": 394.86,
+                "credit": null,
+                "balance": 2327.59
+            },
+            {
+                "date": "2025-04-26T00:00:00Z",
+                "description": "Mobile Payment \u2013 RideShare App",
+                "reference_number": "TX8489",
+                "debit": 203.18,
+                "credit": null,
+                "balance": 2124.41
+            },
+            {
+                "date": "2025-04-07T00:00:00Z",
+                "description": "Utility Bill \u2013 City Electricity",
+                "reference_number": "TX2471",
+                "debit": null,
+                "credit": 33.62,
+                "balance": 2158.03
+            }
+        ],
+        "currency": "USD"
+    },
+    {
+        "status": "completed",
+        "id": "9393cc9c-a5f1-475c-bba6-8d62b3970432",
+        "created_at": "2025-05-05T10:00:00Z",
+        "updated_at": "2025-05-05T12:00:00Z",
+        "deleted_at": null,
+        "class_type": "INV",
+        "cloud_url": "https://res.cloudinary.com/demo/image/upload/v1/file5.png",
+        "account_holder": "Carlos Mendoza",
+        "account_number": "6844709624",
+        "account_type": "Savings",
+        "statement_period_start": "2025-04-01T00:00:00Z",
+        "statement_period_end": "2025-04-30T00:00:00Z",
+        "opening_balance": 2901.95,
+        "closing_balance": 3827.61,
+        "payment_method": "Mobile",
+        "transactions": [
+            {
+                "date": "2025-04-01T00:00:00Z",
+                "description": "Opening Balance",
+                "reference_number": null,
+                "debit": null,
+                "credit": null,
+                "balance": 2901.95
+            },
+            {
+                "date": "2025-04-19T00:00:00Z",
+                "description": "Refund \u2013 Online Retailer",
+                "reference_number": "TX5162",
+                "debit": null,
+                "credit": 480.11,
+                "balance": 3382.06
+            },
+            {
+                "date": "2025-04-02T00:00:00Z",
+                "description": "Restaurant \u2013 The Italian Place",
+                "reference_number": "TX6627",
+                "debit": 57.79,
+                "credit": null,
+                "balance": 3324.27
+            },
+            {
+                "date": "2025-04-15T00:00:00Z",
+                "description": "Restaurant \u2013 The Italian Place",
+                "reference_number": "TX6306",
+                "debit": null,
+                "credit": 465.24,
+                "balance": 3789.51
+            },
+            {
+                "date": "2025-04-30T00:00:00Z",
+                "description": "Online Shopping",
+                "reference_number": "TX8686",
+                "debit": null,
+                "credit": 38.1,
+                "balance": 3827.61
+            }
+        ],
+        "currency": "USD"
+    },
+    {
+        "status": "completed",
+        "id": "17c66c03-90b1-4dbd-869a-e1e48502f622",
+        "created_at": "2025-05-06T10:00:00Z",
+        "updated_at": "2025-05-06T12:00:00Z",
+        "deleted_at": null,
+        "class_type": "INV",
+        "cloud_url": "https://res.cloudinary.com/demo/image/upload/v1/file6.png",
+        "account_holder": "John Doe",
+        "account_number": "1541636398",
+        "account_type": "Savings",
+        "statement_period_start": "2025-04-01T00:00:00Z",
+        "statement_period_end": "2025-04-30T00:00:00Z",
+        "opening_balance": 1670.23,
+        "closing_balance": 2016.25,
+        "payment_method": null,
+        "transactions": [
+            {
+                "date": "2025-04-01T00:00:00Z",
+                "description": "Opening Balance",
+                "reference_number": null,
+                "debit": null,
+                "credit": null,
+                "balance": 1670.23
+            },
+            {
+                "date": "2025-04-28T00:00:00Z",
+                "description": "Restaurant \u2013 The Italian Place",
+                "reference_number": "TX1433",
+                "debit": 257.45,
+                "credit": null,
+                "balance": 1412.78
+            },
+            {
+                "date": "2025-04-25T00:00:00Z",
+                "description": "Utility Bill \u2013 City Electricity",
+                "reference_number": "TX2462",
+                "debit": 73.32,
+                "credit": null,
+                "balance": 1339.46
+            },
+            {
+                "date": "2025-04-04T00:00:00Z",
+                "description": "Interest Earned",
+                "reference_number": "TX5939",
+                "debit": 21.3,
+                "credit": null,
+                "balance": 1318.16
+            },
+            {
+                "date": "2025-04-20T00:00:00Z",
+                "description": "Refund \u2013 Online Retailer",
+                "reference_number": "TX3559",
+                "debit": null,
+                "credit": 487.28,
+                "balance": 1805.44
+            },
+            {
+                "date": "2025-04-27T00:00:00Z",
+                "description": "ATM Withdrawal",
+                "reference_number": "TX7140",
+                "debit": null,
+                "credit": 210.81,
+                "balance": 2016.25
+            }
+        ],
+        "currency": "USD"
+    },
+    {
+        "status": "completed",
+        "id": "e8a7bfb8-a7d2-4860-ae19-28d5c8187e4d",
+        "created_at": "2025-05-07T10:00:00Z",
+        "updated_at": "2025-05-07T12:00:00Z",
+        "deleted_at": null,
+        "class_type": "CRD",
+        "cloud_url": "https://res.cloudinary.com/demo/image/upload/v1/file7.png",
+        "account_holder": "Carlos Mendoza",
+        "account_number": "7670105156",
+        "account_type": "Business",
+        "statement_period_start": "2025-04-01T00:00:00Z",
+        "statement_period_end": "2025-04-30T00:00:00Z",
+        "opening_balance": 966.53,
+        "closing_balance": 856.1,
+        "payment_method": "Wire",
+        "transactions": [
+            {
+                "date": "2025-04-01T00:00:00Z",
+                "description": "Opening Balance",
+                "reference_number": null,
+                "debit": null,
+                "credit": null,
+                "balance": 966.53
+            },
+            {
+                "date": "2025-04-09T00:00:00Z",
+                "description": "Utility Bill \u2013 City Electricity",
+                "reference_number": "TX7366",
+                "debit": null,
+                "credit": 144.75,
+                "balance": 1111.28
+            },
+            {
+                "date": "2025-04-17T00:00:00Z",
+                "description": "Mobile Payment \u2013 RideShare App",
+                "reference_number": "TX9915",
+                "debit": 184.94,
+                "credit": null,
+                "balance": 926.34
+            },
+            {
+                "date": "2025-04-21T00:00:00Z",
+                "description": "Cinema \u2013 Movie Night",
+                "reference_number": "TX3124",
+                "debit": null,
+                "credit": 383.07,
+                "balance": 1309.41
+            },
+            {
+                "date": "2025-04-18T00:00:00Z",
+                "description": "Restaurant \u2013 The Italian Place",
+                "reference_number": "TX8172",
+                "debit": 453.31,
+                "credit": null,
+                "balance": 856.1
+            }
+        ],
+        "currency": "USD"
+    },
+    {
+        "status": "pending",
+        "id": "9c89aa1c-edf5-49b4-9cc4-89c936c842d2",
+        "created_at": "2025-05-08T10:00:00Z",
+        "updated_at": "2025-05-08T12:00:00Z",
+        "deleted_at": null,
+        "class_type": "INV",
+        "cloud_url": "https://res.cloudinary.com/demo/image/upload/v1/file8.png",
+        "account_holder": "Jane Smith",
+        "account_number": "6898514420",
+        "account_type": "Savings",
+        "statement_period_start": "2025-04-01T00:00:00Z",
+        "statement_period_end": "2025-04-30T00:00:00Z",
+        "opening_balance": 1790.65,
+        "closing_balance": 3041.78,
+        "payment_method": "ACH",
+        "transactions": [
+            {
+                "date": "2025-04-01T00:00:00Z",
+                "description": "Opening Balance",
+                "reference_number": null,
+                "debit": null,
+                "credit": null,
+                "balance": 1790.65
+            },
+            {
+                "date": "2025-04-15T00:00:00Z",
+                "description": "Refund \u2013 Online Retailer",
+                "reference_number": "TX2787",
+                "debit": null,
+                "credit": 479.73,
+                "balance": 2270.38
+            },
+            {
+                "date": "2025-04-20T00:00:00Z",
+                "description": "Transfer to Savings Account",
+                "reference_number": "TX4800",
+                "debit": null,
+                "credit": 345.27,
+                "balance": 2615.65
+            },
+            {
+                "date": "2025-04-09T00:00:00Z",
+                "description": "Online Shopping",
+                "reference_number": "TX4737",
+                "debit": null,
+                "credit": 55.46,
+                "balance": 2671.11
+            },
+            {
+                "date": "2025-04-19T00:00:00Z",
+                "description": "Interest Earned",
+                "reference_number": "TX6658",
+                "debit": null,
+                "credit": 370.67,
+                "balance": 3041.78
+            }
+        ],
+        "currency": "USD"
+    },
+    {
+        "status": "pending",
+        "id": "c202105c-8d14-4a73-a37b-a32dea0e7e17",
+        "created_at": "2025-05-09T10:00:00Z",
+        "updated_at": "2025-05-09T12:00:00Z",
+        "deleted_at": null,
+        "class_type": "INV",
+        "cloud_url": "https://res.cloudinary.com/demo/image/upload/v1/file9.png",
+        "account_holder": "Carlos Mendoza",
+        "account_number": "1382839666",
+        "account_type": "Business",
+        "statement_period_start": "2025-04-01T00:00:00Z",
+        "statement_period_end": "2025-04-30T00:00:00Z",
+        "opening_balance": 4403.96,
+        "closing_balance": 3861.18,
+        "payment_method": "Wire",
+        "transactions": [
+            {
+                "date": "2025-04-01T00:00:00Z",
+                "description": "Opening Balance",
+                "reference_number": null,
+                "debit": null,
+                "credit": null,
+                "balance": 4403.96
+            },
+            {
+                "date": "2025-04-23T00:00:00Z",
+                "description": "Cinema \u2013 Movie Night",
+                "reference_number": "TX7065",
+                "debit": 15.47,
+                "credit": null,
+                "balance": 4388.49
+            },
+            {
+                "date": "2025-04-05T00:00:00Z",
+                "description": "ATM Withdrawal",
+                "reference_number": "TX7695",
+                "debit": 204.91,
+                "credit": null,
+                "balance": 4183.58
+            },
+            {
+                "date": "2025-04-24T00:00:00Z",
+                "description": "Restaurant \u2013 The Italian Place",
+                "reference_number": "TX9566",
+                "debit": 421.25,
+                "credit": null,
+                "balance": 3762.33
+            },
+            {
+                "date": "2025-04-28T00:00:00Z",
+                "description": "Utility Bill \u2013 City Electricity",
+                "reference_number": "TX2651",
+                "debit": null,
+                "credit": 497.93,
+                "balance": 4260.26
+            },
+            {
+                "date": "2025-04-01T00:00:00Z",
+                "description": "Transfer to Savings Account",
+                "reference_number": "TX5214",
+                "debit": 164.78,
+                "credit": null,
+                "balance": 4095.48
+            },
+            {
+                "date": "2025-04-03T00:00:00Z",
+                "description": "ATM Withdrawal",
+                "reference_number": "TX6000",
+                "debit": 234.3,
+                "credit": null,
+                "balance": 3861.18
+            }
+        ],
+        "currency": "USD"
+    },
+    {
+        "status": "pending",
+        "id": "fb838b5e-5848-49e3-8764-efc02340d297",
+        "created_at": "2025-05-10T10:00:00Z",
+        "updated_at": "2025-05-10T12:00:00Z",
+        "deleted_at": null,
+        "class_type": "CRD",
+        "cloud_url": "https://res.cloudinary.com/demo/image/upload/v1/file10.png",
+        "account_holder": "Jane Smith",
+        "account_number": "4230064778",
+        "account_type": "Checking",
+        "statement_period_start": "2025-04-01T00:00:00Z",
+        "statement_period_end": "2025-04-30T00:00:00Z",
+        "opening_balance": 4869.04,
+        "closing_balance": 6110.35,
+        "payment_method": "ACH",
+        "transactions": [
+            {
+                "date": "2025-04-01T00:00:00Z",
+                "description": "Opening Balance",
+                "reference_number": null,
+                "debit": null,
+                "credit": null,
+                "balance": 4869.04
+            },
+            {
+                "date": "2025-04-29T00:00:00Z",
+                "description": "Refund \u2013 Online Retailer",
+                "reference_number": "TX8018",
+                "debit": null,
+                "credit": 455.37,
+                "balance": 5324.41
+            },
+            {
+                "date": "2025-04-15T00:00:00Z",
+                "description": "Interest Earned",
+                "reference_number": "TX8344",
+                "debit": null,
+                "credit": 110.83,
+                "balance": 5435.24
+            },
+            {
+                "date": "2025-04-08T00:00:00Z",
+                "description": "Restaurant \u2013 The Italian Place",
+                "reference_number": "TX8778",
+                "debit": null,
+                "credit": 448.58,
+                "balance": 5883.82
+            },
+            {
+                "date": "2025-04-18T00:00:00Z",
+                "description": "Utility Bill \u2013 City Electricity",
+                "reference_number": "TX9755",
+                "debit": 82.51,
+                "credit": null,
+                "balance": 5801.31
+            },
+            {
+                "date": "2025-04-16T00:00:00Z",
+                "description": "Interest Earned",
+                "reference_number": "TX1715",
+                "debit": null,
+                "credit": 309.04,
+                "balance": 6110.35
+            }
+        ],
+        "currency": "USD"
+    },
+    {
+        "status": "completed",
+        "id": "40b2c5f9-3719-478e-84b7-e97451742ae3",
+        "created_at": "2025-05-11T10:00:00Z",
+        "updated_at": "2025-05-11T12:00:00Z",
+        "deleted_at": null,
+        "class_type": "CRD",
+        "cloud_url": "https://res.cloudinary.com/demo/image/upload/v1/file11.png",
+        "account_holder": "Emily Davis",
+        "account_number": "7077249944",
+        "account_type": "Business",
+        "statement_period_start": "2025-04-01T00:00:00Z",
+        "statement_period_end": "2025-04-30T00:00:00Z",
+        "opening_balance": 865.24,
+        "closing_balance": 1455.65,
+        "payment_method": null,
+        "transactions": [
+            {
+                "date": "2025-04-01T00:00:00Z",
+                "description": "Opening Balance",
+                "reference_number": null,
+                "debit": null,
+                "credit": null,
+                "balance": 865.24
+            },
+            {
+                "date": "2025-04-10T00:00:00Z",
+                "description": "Online Shopping",
+                "reference_number": "TX3008",
+                "debit": null,
+                "credit": 228.27,
+                "balance": 1093.51
+            },
+            {
+                "date": "2025-04-22T00:00:00Z",
+                "description": "Cinema \u2013 Movie Night",
+                "reference_number": "TX6085",
+                "debit": 379.57,
+                "credit": null,
+                "balance": 713.94
+            },
+            {
+                "date": "2025-04-04T00:00:00Z",
+                "description": "Mobile Payment \u2013 RideShare App",
+                "reference_number": "TX8359",
+                "debit": null,
+                "credit": 347.64,
+                "balance": 1061.58
+            },
+            {
+                "date": "2025-04-20T00:00:00Z",
+                "description": "Mobile Payment \u2013 RideShare App",
+                "reference_number": "TX6708",
+                "debit": null,
+                "credit": 394.07,
+                "balance": 1455.65
+            }
+        ],
+        "currency": "USD"
+    },
+    {
+        "status": "pending",
+        "id": "efca6a5b-8b2f-4581-978c-e5a5f4385684",
+        "created_at": "2025-05-12T10:00:00Z",
+        "updated_at": "2025-05-12T12:00:00Z",
+        "deleted_at": null,
+        "class_type": "BNK",
+        "cloud_url": "https://res.cloudinary.com/demo/image/upload/v1/file12.png",
+        "account_holder": "Jane Smith",
+        "account_number": "7447689306",
+        "account_type": "Business",
+        "statement_period_start": "2025-04-01T00:00:00Z",
+        "statement_period_end": "2025-04-30T00:00:00Z",
+        "opening_balance": 4946.57,
+        "closing_balance": 5173.94,
+        "payment_method": "ACH",
+        "transactions": [
+            {
+                "date": "2025-04-01T00:00:00Z",
+                "description": "Opening Balance",
+                "reference_number": null,
+                "debit": null,
+                "credit": null,
+                "balance": 4946.57
+            },
+            {
+                "date": "2025-04-17T00:00:00Z",
+                "description": "ATM Withdrawal",
+                "reference_number": "TX4962",
+                "debit": null,
+                "credit": 128.93,
+                "balance": 5075.5
+            },
+            {
+                "date": "2025-04-27T00:00:00Z",
+                "description": "Refund \u2013 Online Retailer",
+                "reference_number": "TX7133",
+                "debit": null,
+                "credit": 129.28,
+                "balance": 5204.78
+            },
+            {
+                "date": "2025-04-07T00:00:00Z",
+                "description": "Utility Bill \u2013 City Electricity",
+                "reference_number": "TX3509",
+                "debit": 57.25,
+                "credit": null,
+                "balance": 5147.53
+            },
+            {
+                "date": "2025-04-24T00:00:00Z",
+                "description": "Cinema \u2013 Movie Night",
+                "reference_number": "TX3854",
+                "debit": null,
+                "credit": 26.41,
+                "balance": 5173.94
+            }
+        ],
+        "currency": "USD"
+    },
+    {
+        "status": "completed",
+        "id": "194604e9-466d-4946-8890-ba2af82777cf",
+        "created_at": "2025-05-13T10:00:00Z",
+        "updated_at": "2025-05-13T12:00:00Z",
+        "deleted_at": null,
+        "class_type": "BNK",
+        "cloud_url": "https://res.cloudinary.com/demo/image/upload/v1/file13.png",
+        "account_holder": "Jane Smith",
+        "account_number": "3481805963",
+        "account_type": "Checking",
+        "statement_period_start": "2025-04-01T00:00:00Z",
+        "statement_period_end": "2025-04-30T00:00:00Z",
+        "opening_balance": 4933.75,
+        "closing_balance": 6066.67,
+        "payment_method": "Wire",
+        "transactions": [
+            {
+                "date": "2025-04-01T00:00:00Z",
+                "description": "Opening Balance",
+                "reference_number": null,
+                "debit": null,
+                "credit": null,
+                "balance": 4933.75
+            },
+            {
+                "date": "2025-04-19T00:00:00Z",
+                "description": "ATM Withdrawal",
+                "reference_number": "TX9628",
+                "debit": null,
+                "credit": 349.46,
+                "balance": 5283.21
+            },
+            {
+                "date": "2025-04-22T00:00:00Z",
+                "description": "Utility Bill \u2013 City Electricity",
+                "reference_number": "TX8115",
+                "debit": null,
+                "credit": 143.29,
+                "balance": 5426.5
+            },
+            {
+                "date": "2025-04-13T00:00:00Z",
+                "description": "Transfer to Savings Account",
+                "reference_number": "TX1474",
+                "debit": null,
+                "credit": 146.05,
+                "balance": 5572.55
+            },
+            {
+                "date": "2025-04-07T00:00:00Z",
+                "description": "Cinema \u2013 Movie Night",
+                "reference_number": "TX3400",
+                "debit": null,
+                "credit": 494.12,
+                "balance": 6066.67
+            }
+        ],
+        "currency": "USD"
+    },
+    {
+        "status": "pending",
+        "id": "3bc1c6bd-5323-4642-9b40-dc1610604b57",
+        "created_at": "2025-05-14T10:00:00Z",
+        "updated_at": "2025-05-14T12:00:00Z",
+        "deleted_at": null,
+        "class_type": "BNK",
+        "cloud_url": "https://res.cloudinary.com/demo/image/upload/v1/file14.png",
+        "account_holder": "John Doe",
+        "account_number": "2691091203",
+        "account_type": "Checking",
+        "statement_period_start": "2025-04-01T00:00:00Z",
+        "statement_period_end": "2025-04-30T00:00:00Z",
+        "opening_balance": 1105.88,
+        "closing_balance": 1948.65,
+        "payment_method": "Wire",
+        "transactions": [
+            {
+                "date": "2025-04-01T00:00:00Z",
+                "description": "Opening Balance",
+                "reference_number": null,
+                "debit": null,
+                "credit": null,
+                "balance": 1105.88
+            },
+            {
+                "date": "2025-04-21T00:00:00Z",
+                "description": "Utility Bill \u2013 City Electricity",
+                "reference_number": "TX1718",
+                "debit": null,
+                "credit": 217.42,
+                "balance": 1323.3
+            },
+            {
+                "date": "2025-04-29T00:00:00Z",
+                "description": "Utility Bill \u2013 City Electricity",
+                "reference_number": "TX7816",
+                "debit": null,
+                "credit": 346.79,
+                "balance": 1670.09
+            },
+            {
+                "date": "2025-04-22T00:00:00Z",
+                "description": "Grocery Store \u2013 FreshMart",
+                "reference_number": "TX8169",
+                "debit": null,
+                "credit": 45.45,
+                "balance": 1715.54
+            },
+            {
+                "date": "2025-04-19T00:00:00Z",
+                "description": "Mobile Payment \u2013 RideShare App",
+                "reference_number": "TX9791",
+                "debit": null,
+                "credit": 233.11,
+                "balance": 1948.65
+            }
+        ],
+        "currency": "USD"
+    },
+    {
+        "status": "pending",
+        "id": "fe923746-fa29-4e83-81e8-ec2ff78c922e",
+        "created_at": "2025-05-15T10:00:00Z",
+        "updated_at": "2025-05-15T12:00:00Z",
+        "deleted_at": null,
+        "class_type": "BNK",
+        "cloud_url": "https://res.cloudinary.com/demo/image/upload/v1/file15.png",
+        "account_holder": "Carlos Mendoza",
+        "account_number": "8510623463",
+        "account_type": "Savings",
+        "statement_period_start": "2025-04-01T00:00:00Z",
+        "statement_period_end": "2025-04-30T00:00:00Z",
+        "opening_balance": 2025.06,
+        "closing_balance": 935.93,
+        "payment_method": "ACH",
+        "transactions": [
+            {
+                "date": "2025-04-01T00:00:00Z",
+                "description": "Opening Balance",
+                "reference_number": null,
+                "debit": null,
+                "credit": null,
+                "balance": 2025.06
+            },
+            {
+                "date": "2025-04-04T00:00:00Z",
+                "description": "Utility Bill \u2013 City Electricity",
+                "reference_number": "TX4809",
+                "debit": 331.91,
+                "credit": null,
+                "balance": 1693.15
+            },
+            {
+                "date": "2025-04-09T00:00:00Z",
+                "description": "Restaurant \u2013 The Italian Place",
+                "reference_number": "TX5103",
+                "debit": null,
+                "credit": 49.58,
+                "balance": 1742.73
+            },
+            {
+                "date": "2025-04-20T00:00:00Z",
+                "description": "Online Shopping",
+                "reference_number": "TX7394",
+                "debit": 369.01,
+                "credit": null,
+                "balance": 1373.72
+            },
+            {
+                "date": "2025-04-25T00:00:00Z",
+                "description": "Transfer to Savings Account",
+                "reference_number": "TX5275",
+                "debit": null,
+                "credit": 69.71,
+                "balance": 1443.43
+            },
+            {
+                "date": "2025-04-10T00:00:00Z",
+                "description": "Online Shopping",
+                "reference_number": "TX8780",
+                "debit": 217.56,
+                "credit": null,
+                "balance": 1225.87
+            },
+            {
+                "date": "2025-04-23T00:00:00Z",
+                "description": "Online Shopping",
+                "reference_number": "TX5649",
+                "debit": 289.94,
+                "credit": null,
+                "balance": 935.93
+            }
+        ],
+        "currency": "USD"
+    }
+]

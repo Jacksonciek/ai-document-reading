@@ -1,0 +1,47 @@
+PurchaseInvoice:
+  doc: |
+      Represents a transaction paid by your firm towards another firm. For example
+      Outgoing payment of $405.00 made to Horizon Marketing Ltd., reference TCG-P-2025-002-PMT-01.
+      is a purchase invoice since payment is made outwards from the firm.
+      If the transaction DOES NOT HAVE a reference number,  or DOES NOT represent 
+      a formal invoice (i.e. salary pay (internal within the firm iteself)) is NOT an invoice.
+  subtype: False
+  deps: None
+  fields:
+    firm_name:
+      type: str
+      description: "Name of the firm that issued the invoice, for PurchaseInvoice, this cannot be the firm you are working with. PurchaseInvoiceTransaction means that the firm you are working with is paying to the firm that issued the invoice (INVOICE FROM ISSUING FIRM TO YOUR FIRM)."
+      sql_flags:
+        nullable: True
+
+SalesInvoice:
+  subtype: False
+  deps: None
+  doc: |
+      Represents a transaction paid towards your firm from another firm. For example
+      Incoming payment of $405.00 received from NovaTech Hardware Solutions under reference TCG-S-2025-004-PMT-01.
+      is a SALES invoice since payment is made inwards towards the firm.
+      If the transaction DOES NOT HAVE a reference number,  or DOES NOT represent 
+      a formal invoice (i.e. salary pay (internal within the firm iteself)) is NOT an invoice.
+  fields:
+    firm_name:
+      type: str
+      description: "Name of the client the invoice is targeted to (Sales Invoice is issued by the firm you are working with itself). SalesInvoice means that the firm you are wroking with is creating the invoice (from YOUR FIRM to CLIENT)."
+      sql_flags:
+        nullable: True
+
+OtherDeposit:
+  subtype: False
+  deps: None
+  doc: |
+      Represents INCOMING transaction other than SalesInvoice or does not have reference number.
+  fields:
+
+OtherPayment:
+  subtype: False
+  deps: None
+  doc: |
+      Represents OUTGOING transaction other than PurchaseInvoice, or does not have reference number.
+      If the transaction seem to have an invoice number, or can be tracked, use PaymentInvoice.
+  fields:
+    

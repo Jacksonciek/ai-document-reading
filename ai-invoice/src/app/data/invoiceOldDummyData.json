@@ -1,0 +1,646 @@
+[
+  {
+    "firm": "Bright Future Inc.",
+    "client": "EcoSys Corp.",
+    "invoiceNumber": "INV-1001",
+    "date": "2025-05-01T00:00:00",
+    "dueDate": "2025-05-15T00:00:00",
+    "items": [
+      {
+        "description": "Energy Audit",
+        "quantity": 3,
+        "unitPrice": 442.28,
+        "total": 1326.84
+      },
+      {
+        "description": "Web Development",
+        "quantity": 10,
+        "unitPrice": 416.44,
+        "total": 4164.4
+      },
+      {
+        "description": "App Design",
+        "quantity": 7,
+        "unitPrice": 364.1,
+        "total": 2548.7
+      }
+    ],
+    "subtotal": 8039.94,
+    "taxRate": 13,
+    "taxAmount": 1045.19,
+    "totalAmount": 9085.13
+  },
+  {
+    "firm": "Acme Consulting Ltd.",
+    "client": "TechSphere",
+    "invoiceNumber": "INV-1002",
+    "date": "2025-05-02T00:00:00",
+    "dueDate": "2025-05-16T00:00:00",
+    "items": [
+      {
+        "description": "App Design",
+        "quantity": 2,
+        "unitPrice": 117.04,
+        "total": 234.08
+      },
+      {
+        "description": "Brand Strategy",
+        "quantity": 4,
+        "unitPrice": 382.48,
+        "total": 1529.92
+      },
+      {
+        "description": "Brand Strategy",
+        "quantity": 10,
+        "unitPrice": 229.4,
+        "total": 2294.0
+      },
+      {
+        "description": "UX Research",
+        "quantity": 1,
+        "unitPrice": 222.91,
+        "total": 222.91
+      }
+    ],
+    "subtotal": 4280.91,
+    "taxRate": 10,
+    "taxAmount": 428.09,
+    "totalAmount": 4709.0
+  },
+  {
+    "firm": "Blue Ocean LLC",
+    "client": "John Doe Enterprises",
+    "invoiceNumber": "INV-1003",
+    "date": "2025-05-03T00:00:00",
+    "dueDate": "2025-05-17T00:00:00",
+    "items": [
+      {
+        "description": "App Design",
+        "quantity": 3,
+        "unitPrice": 263.54,
+        "total": 790.62
+      },
+      {
+        "description": "Follow-up Support",
+        "quantity": 8,
+        "unitPrice": 107.72,
+        "total": 861.76
+      },
+      {
+        "description": "Market Analysis",
+        "quantity": 8,
+        "unitPrice": 220.45,
+        "total": 1763.6
+      }
+    ],
+    "subtotal": 3415.98,
+    "taxRate": 5,
+    "taxAmount": 170.8,
+    "totalAmount": 3586.78
+  },
+  {
+    "firm": "Bright Future Inc.",
+    "client": "NovaTech",
+    "invoiceNumber": "INV-1004",
+    "date": "2025-05-04T00:00:00",
+    "dueDate": "2025-05-18T00:00:00",
+    "items": [
+      {
+        "description": "Web Development",
+        "quantity": 2,
+        "unitPrice": 263.83,
+        "total": 527.66
+      },
+      {
+        "description": "Web Development",
+        "quantity": 4,
+        "unitPrice": 93.14,
+        "total": 372.56
+      },
+      {
+        "description": "Consulting Hours",
+        "quantity": 10,
+        "unitPrice": 71.55,
+        "total": 715.5
+      }
+    ],
+    "subtotal": 1615.72,
+    "taxRate": 10,
+    "taxAmount": 161.57,
+    "totalAmount": 1777.29
+  },
+  {
+    "firm": "Visionary Solutions",
+    "client": "EcoSys Corp.",
+    "invoiceNumber": "INV-1005",
+    "date": "2025-05-05T00:00:00",
+    "dueDate": "2025-05-19T00:00:00",
+    "items": [
+      {
+        "description": "Report Preparation",
+        "quantity": 1,
+        "unitPrice": 239.88,
+        "total": 239.88
+      },
+      {
+        "description": "Market Analysis",
+        "quantity": 10,
+        "unitPrice": 226.86,
+        "total": 2268.6
+      },
+      {
+        "description": "Brand Strategy",
+        "quantity": 10,
+        "unitPrice": 54.09,
+        "total": 540.9
+      }
+    ],
+    "subtotal": 3049.38,
+    "taxRate": 13,
+    "taxAmount": 396.42,
+    "totalAmount": 3445.8
+  },
+  {
+    "firm": "Bright Future Inc.",
+    "client": "John Doe Enterprises",
+    "invoiceNumber": "INV-1006",
+    "date": "2025-05-06T00:00:00",
+    "dueDate": "2025-05-20T00:00:00",
+    "items": [
+      {
+        "description": "App Design",
+        "quantity": 7,
+        "unitPrice": 385.53,
+        "total": 2698.71
+      },
+      {
+        "description": "Efficiency Recommendations",
+        "quantity": 5,
+        "unitPrice": 482.27,
+        "total": 2411.35
+      },
+      {
+        "description": "UX Research",
+        "quantity": 2,
+        "unitPrice": 92.98,
+        "total": 185.96
+      }
+    ],
+    "subtotal": 5296.02,
+    "taxRate": 5,
+    "taxAmount": 264.8,
+    "totalAmount": 5560.82
+  },
+  {
+    "firm": "Visionary Solutions",
+    "client": "John Doe Enterprises",
+    "invoiceNumber": "INV-1007",
+    "date": "2025-05-07T00:00:00",
+    "dueDate": "2025-05-21T00:00:00",
+    "items": [
+      {
+        "description": "Brand Strategy",
+        "quantity": 8,
+        "unitPrice": 237.72,
+        "total": 1901.76
+      },
+      {
+        "description": "Energy Audit",
+        "quantity": 5,
+        "unitPrice": 244.47,
+        "total": 1222.35
+      },
+      {
+        "description": "Follow-up Support",
+        "quantity": 1,
+        "unitPrice": 136.59,
+        "total": 136.59
+      }
+    ],
+    "subtotal": 3260.7,
+    "taxRate": 13,
+    "taxAmount": 423.89,
+    "totalAmount": 3684.59
+  },
+  {
+    "firm": "Visionary Solutions",
+    "client": "John Doe Enterprises",
+    "invoiceNumber": "INV-1008",
+    "date": "2025-05-08T00:00:00",
+    "dueDate": "2025-05-22T00:00:00",
+    "items": [
+      {
+        "description": "Consulting Hours",
+        "quantity": 2,
+        "unitPrice": 481.38,
+        "total": 962.76
+      },
+      {
+        "description": "Efficiency Recommendations",
+        "quantity": 2,
+        "unitPrice": 116.27,
+        "total": 232.54
+      }
+    ],
+    "subtotal": 1195.3,
+    "taxRate": 13,
+    "taxAmount": 155.39,
+    "totalAmount": 1350.69
+  },
+  {
+    "firm": "Summit Advisors",
+    "client": "TechSphere",
+    "invoiceNumber": "INV-1009",
+    "date": "2025-05-09T00:00:00",
+    "dueDate": "2025-05-23T00:00:00",
+    "items": [
+      {
+        "description": "Consulting Hours",
+        "quantity": 10,
+        "unitPrice": 223.97,
+        "total": 2239.7
+      },
+      {
+        "description": "Market Analysis",
+        "quantity": 3,
+        "unitPrice": 354.91,
+        "total": 1064.73
+      },
+      {
+        "description": "Brand Strategy",
+        "quantity": 10,
+        "unitPrice": 479.91,
+        "total": 4799.1
+      },
+      {
+        "description": "Follow-up Support",
+        "quantity": 4,
+        "unitPrice": 137.08,
+        "total": 548.32
+      }
+    ],
+    "subtotal": 8651.85,
+    "taxRate": 8,
+    "taxAmount": 692.15,
+    "totalAmount": 9344.0
+  },
+  {
+    "firm": "Acme Consulting Ltd.",
+    "client": "TechSphere",
+    "invoiceNumber": "INV-1010",
+    "date": "2025-05-10T00:00:00",
+    "dueDate": "2025-05-24T00:00:00",
+    "items": [
+      {
+        "description": "UX Research",
+        "quantity": 2,
+        "unitPrice": 368.28,
+        "total": 736.56
+      },
+      {
+        "description": "Follow-up Support",
+        "quantity": 10,
+        "unitPrice": 73.23,
+        "total": 732.3
+      },
+      {
+        "description": "Web Development",
+        "quantity": 10,
+        "unitPrice": 135.01,
+        "total": 1350.1
+      },
+      {
+        "description": "Market Analysis",
+        "quantity": 7,
+        "unitPrice": 297.52,
+        "total": 2082.64
+      }
+    ],
+    "subtotal": 4901.6,
+    "taxRate": 8,
+    "taxAmount": 392.13,
+    "totalAmount": 5293.73
+  },
+  {
+    "firm": "Bright Future Inc.",
+    "client": "EcoSys Corp.",
+    "invoiceNumber": "INV-1011",
+    "date": "2025-05-11T00:00:00",
+    "dueDate": "2025-05-25T00:00:00",
+    "items": [
+      {
+        "description": "Web Development",
+        "quantity": 10,
+        "unitPrice": 296.53,
+        "total": 2965.3
+      },
+      {
+        "description": "Follow-up Support",
+        "quantity": 2,
+        "unitPrice": 124.81,
+        "total": 249.62
+      },
+      {
+        "description": "UX Research",
+        "quantity": 4,
+        "unitPrice": 479.32,
+        "total": 1917.28
+      },
+      {
+        "description": "Report Preparation",
+        "quantity": 4,
+        "unitPrice": 448.79,
+        "total": 1795.16
+      }
+    ],
+    "subtotal": 6927.36,
+    "taxRate": 5,
+    "taxAmount": 346.37,
+    "totalAmount": 7273.73
+  },
+  {
+    "firm": "Summit Advisors",
+    "client": "John Doe Enterprises",
+    "invoiceNumber": "INV-1012",
+    "date": "2025-05-12T00:00:00",
+    "dueDate": "2025-05-26T00:00:00",
+    "items": [
+      {
+        "description": "Efficiency Recommendations",
+        "quantity": 7,
+        "unitPrice": 450.21,
+        "total": 3151.47
+      },
+      {
+        "description": "Brand Strategy",
+        "quantity": 10,
+        "unitPrice": 280.25,
+        "total": 2802.5
+      },
+      {
+        "description": "Follow-up Support",
+        "quantity": 1,
+        "unitPrice": 458.38,
+        "total": 458.38
+      },
+      {
+        "description": "Web Development",
+        "quantity": 3,
+        "unitPrice": 191.61,
+        "total": 574.83
+      }
+    ],
+    "subtotal": 6987.18,
+    "taxRate": 13,
+    "taxAmount": 908.33,
+    "totalAmount": 7895.51
+  },
+  {
+    "firm": "Summit Advisors",
+    "client": "NovaTech",
+    "invoiceNumber": "INV-1013",
+    "date": "2025-05-13T00:00:00",
+    "dueDate": "2025-05-27T00:00:00",
+    "items": [
+      {
+        "description": "App Design",
+        "quantity": 9,
+        "unitPrice": 213.56,
+        "total": 1922.04
+      },
+      {
+        "description": "UX Research",
+        "quantity": 9,
+        "unitPrice": 78.42,
+        "total": 705.78
+      }
+    ],
+    "subtotal": 2627.82,
+    "taxRate": 8,
+    "taxAmount": 210.23,
+    "totalAmount": 2838.05
+  },
+  {
+    "firm": "Bright Future Inc.",
+    "client": "Green Energy Solutions",
+    "invoiceNumber": "INV-1014",
+    "date": "2025-05-14T00:00:00",
+    "dueDate": "2025-05-28T00:00:00",
+    "items": [
+      {
+        "description": "Efficiency Recommendations",
+        "quantity": 1,
+        "unitPrice": 496.25,
+        "total": 496.25
+      },
+      {
+        "description": "Consulting Hours",
+        "quantity": 1,
+        "unitPrice": 368.23,
+        "total": 368.23
+      },
+      {
+        "description": "Consulting Hours",
+        "quantity": 5,
+        "unitPrice": 308.55,
+        "total": 1542.75
+      }
+    ],
+    "subtotal": 2407.23,
+    "taxRate": 10,
+    "taxAmount": 240.72,
+    "totalAmount": 2647.95
+  },
+  {
+    "firm": "Bright Future Inc.",
+    "client": "NovaTech",
+    "invoiceNumber": "INV-1015",
+    "date": "2025-05-15T00:00:00",
+    "dueDate": "2025-05-29T00:00:00",
+    "items": [
+      {
+        "description": "App Design",
+        "quantity": 6,
+        "unitPrice": 134.18,
+        "total": 805.08
+      },
+      {
+        "description": "Market Analysis",
+        "quantity": 7,
+        "unitPrice": 334.81,
+        "total": 2343.67
+      },
+      {
+        "description": "Consulting Hours",
+        "quantity": 4,
+        "unitPrice": 474.36,
+        "total": 1897.44
+      },
+      {
+        "description": "Efficiency Recommendations",
+        "quantity": 3,
+        "unitPrice": 352.57,
+        "total": 1057.71
+      }
+    ],
+    "subtotal": 6103.9,
+    "taxRate": 8,
+    "taxAmount": 488.31,
+    "totalAmount": 6592.21
+  },
+  {
+    "firm": "Blue Ocean LLC",
+    "client": "TechSphere",
+    "invoiceNumber": "INV-1016",
+    "date": "2025-05-16T00:00:00",
+    "dueDate": "2025-05-30T00:00:00",
+    "items": [
+      {
+        "description": "Follow-up Support",
+        "quantity": 5,
+        "unitPrice": 285.72,
+        "total": 1428.6
+      },
+      {
+        "description": "Report Preparation",
+        "quantity": 9,
+        "unitPrice": 179.13,
+        "total": 1612.17
+      },
+      {
+        "description": "Follow-up Support",
+        "quantity": 1,
+        "unitPrice": 309.58,
+        "total": 309.58
+      }
+    ],
+    "subtotal": 3350.35,
+    "taxRate": 13,
+    "taxAmount": 435.55,
+    "totalAmount": 3785.9
+  },
+  {
+    "firm": "Blue Ocean LLC",
+    "client": "Green Energy Solutions",
+    "invoiceNumber": "INV-1017",
+    "date": "2025-05-17T00:00:00",
+    "dueDate": "2025-05-31T00:00:00",
+    "items": [
+      {
+        "description": "Web Development",
+        "quantity": 2,
+        "unitPrice": 215.3,
+        "total": 430.6
+      },
+      {
+        "description": "UX Research",
+        "quantity": 1,
+        "unitPrice": 166.0,
+        "total": 166.0
+      }
+    ],
+    "subtotal": 596.6,
+    "taxRate": 13,
+    "taxAmount": 77.56,
+    "totalAmount": 674.16
+  },
+  {
+    "firm": "Summit Advisors",
+    "client": "John Doe Enterprises",
+    "invoiceNumber": "INV-1018",
+    "date": "2025-05-18T00:00:00",
+    "dueDate": "2025-06-01T00:00:00",
+    "items": [
+      {
+        "description": "Report Preparation",
+        "quantity": 9,
+        "unitPrice": 362.59,
+        "total": 3263.31
+      },
+      {
+        "description": "UX Research",
+        "quantity": 5,
+        "unitPrice": 218.3,
+        "total": 1091.5
+      },
+      {
+        "description": "Efficiency Recommendations",
+        "quantity": 8,
+        "unitPrice": 79.98,
+        "total": 639.84
+      },
+      {
+        "description": "UX Research",
+        "quantity": 10,
+        "unitPrice": 167.21,
+        "total": 1672.1
+      }
+    ],
+    "subtotal": 6666.75,
+    "taxRate": 8,
+    "taxAmount": 533.34,
+    "totalAmount": 7200.09
+  },
+  {
+    "firm": "Visionary Solutions",
+    "client": "Green Energy Solutions",
+    "invoiceNumber": "INV-1019",
+    "date": "2025-05-19T00:00:00",
+    "dueDate": "2025-06-02T00:00:00",
+    "items": [
+      {
+        "description": "Brand Strategy",
+        "quantity": 4,
+        "unitPrice": 116.39,
+        "total": 465.56
+      },
+      {
+        "description": "Web Development",
+        "quantity": 4,
+        "unitPrice": 430.01,
+        "total": 1720.04
+      }
+    ],
+    "subtotal": 2185.6,
+    "taxRate": 13,
+    "taxAmount": 284.13,
+    "totalAmount": 2469.73
+  },
+  {
+    "firm": "Visionary Solutions",
+    "client": "Green Energy Solutions",
+    "invoiceNumber": "INV-1020",
+    "date": "2025-05-20T00:00:00",
+    "dueDate": "2025-06-03T00:00:00",
+    "items": [
+      {
+        "description": "App Design",
+        "quantity": 9,
+        "unitPrice": 496.88,
+        "total": 4471.92
+      },
+      {
+        "description": "App Design",
+        "quantity": 3,
+        "unitPrice": 368.77,
+        "total": 1106.31
+      },
+      {
+        "description": "Consulting Hours",
+        "quantity": 3,
+        "unitPrice": 309.84,
+        "total": 929.52
+      },
+      {
+        "description": "Follow-up Support",
+        "quantity": 6,
+        "unitPrice": 200.7,
+        "total": 1204.2
+      }
+    ],
+    "subtotal": 7711.95,
+    "taxRate": 13,
+    "taxAmount": 1002.55,
+    "totalAmount": 8714.5
+  }
+]

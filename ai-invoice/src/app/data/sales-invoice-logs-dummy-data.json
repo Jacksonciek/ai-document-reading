@@ -1,0 +1,566 @@
+[
+    {
+        "invoice_number": "OT-5609",
+        "status": "pending",
+        "id": "3bb9ade2-e79a-401e-b813-3b7a7d3a94c8",
+        "created_at": "2025-05-13 22:59:11",
+        "updated_at": "2025-05-13 22:59:11",
+        "deleted_at": null,
+        "class_type": "INV",
+        "cloud_url": "https://res.cloudinary.com/dvhs3c8t4/image/upload/v1747202349/cee2q0bao5yuhvlbzfrc.png",
+        "firm_name": "OceanTrail Equipment Co.",
+        "client_name": "Delta Marine Services",
+        "invoice_date": "2025-02-07 00:00:00",
+        "due_date": "2025-02-28 00:00:00",
+        "items": [
+            {
+                "item_name": "Stainless Steel Anchor Chain (100ft)",
+                "item_desc": "",
+                "item_qty": 3,
+                "item_price": 299.99
+            },
+            {
+                "item_name": "Marine GPS Unit",
+                "item_desc": "",
+                "item_qty": 2,
+                "item_price": 549.5
+            }
+        ],
+        "tax": [
+            {
+                "tax_type": "Tax (12%)",
+                "tax_amount": 263.94
+            }
+        ],
+        "total_invoice": 2593.9,
+        "currency": "USD"
+    },
+    {
+        "invoice_number": "ORN-3321",
+        "status": "pending",
+        "id": "86b1dc27-3272-414d-afc1-0445d3a3dce0",
+        "created_at": "2025-05-13 22:58:57",
+        "updated_at": "2025-05-13 22:58:57",
+        "deleted_at": null,
+        "class_type": "INV",
+        "cloud_url": "https://res.cloudinary.com/dvhs3c8t4/image/upload/v1747202336/lmreqvu2xzvfs6xg0gn9.png",
+        "firm_name": "Orion Design Co.",
+        "client_name": "Horizon Marketing Ltd.",
+        "invoice_date": "2025-04-15 00:00:00",
+        "due_date": "2025-04-30 00:00:00",
+        "items": [
+            {
+                "item_name": "UX/UI Design Package",
+                "item_desc": "",
+                "item_qty": 1,
+                "item_price": 3200
+            },
+            {
+                "item_name": "Logo Redesign",
+                "item_desc": "",
+                "item_qty": 1,
+                "item_price": 850
+            },
+            {
+                "item_name": "Branding Guidelines Document",
+                "item_desc": "",
+                "item_qty": 1,
+                "item_price": 450
+            }
+        ],
+        "tax": [
+            {
+                "tax_type": "Tax (5%)",
+                "tax_amount": 175
+            }
+        ],
+        "total_invoice": 4675,
+        "currency": "USD"
+    },
+    {
+        "invoice_number": "NT-9045",
+        "status": "pending",
+        "id": "94f795cc-d578-47b4-b6e3-42f331b8f2c0",
+        "created_at": "2025-05-13 22:59:17",
+        "updated_at": "2025-05-13 22:59:17",
+        "deleted_at": null,
+        "class_type": "INV",
+        "cloud_url": "https://res.cloudinary.com/dvhs3c8t4/image/upload/v1747202356/t58pqc3gxujtvodboh4a.pdf",
+        "firm_name": "NovaTech Hardware Solutions",
+        "client_name": "Atlas Retail Group",
+        "invoice_date": "2025-05-07 00:00:00",
+        "due_date": "2025-05-20 00:00:00",
+        "items": [
+            {
+                "item_name": "Wireless Routers (Model XR500)",
+                "item_desc": "",
+                "item_qty": 5,
+                "item_price": 89.99
+            },
+            {
+                "item_name": "Cat6 Ethernet Cables (50ft)",
+                "item_desc": "",
+                "item_qty": 10,
+                "item_price": 14.5
+            },
+            {
+                "item_name": "Rack Mount Shelves",
+                "item_desc": "",
+                "item_qty": 2,
+                "item_price": 120
+            }
+        ],
+        "tax": [
+            {
+                "tax_type": "Tax (8%)",
+                "tax_amount": 66.8
+            }
+        ],
+        "total_invoice": 901.75,
+        "currency": "USD"
+    },
+    {
+        "invoice_number": "VX-1042",
+        "status": "pending",
+        "id": "edbd8adb-020e-4aeb-94cf-9c901f7dd60f",
+        "created_at": "2025-05-13 22:59:10",
+        "updated_at": "2025-05-13 22:59:10",
+        "deleted_at": null,
+        "class_type": "INV",
+        "cloud_url": "https://res.cloudinary.com/dvhs3c8t4/image/upload/v1747202349/cee2q0bao5yuhvlbzfrc.png",
+        "firm_name": "Vertex Technology Ltd.",
+        "client_name": "Skylink Aeronautics",
+        "invoice_date": "2025-02-05 00:00:00",
+        "due_date": "2025-02-20 00:00:00",
+        "items": [
+            {
+                "item_name": "Flight Control Interface Module",
+                "item_desc": "",
+                "item_qty": 2,
+                "item_price": 1450
+            },
+            {
+                "item_name": "Sensor Calibration Toolkit",
+                "item_desc": "",
+                "item_qty": 1,
+                "item_price": 750
+            }
+        ],
+        "tax": [
+            {
+                "tax_type": "Tax (10%)",
+                "tax_amount": 365
+            }
+        ],
+        "total_invoice": 4015,
+        "currency": "USD"
+    },
+    {
+        "invoice_number": "2105167245",
+        "status": "pending",
+        "id": "f469faa3-4060-4931-a0b2-f722363ca679",
+        "created_at": "2025-05-13 22:59:03",
+        "updated_at": "2025-05-13 22:59:03",
+        "deleted_at": null,
+        "class_type": "INV",
+        "cloud_url": "https://res.cloudinary.com/dvhs3c8t4/image/upload/v1747202342/yzgj2a41gykwbt8bmrci.pdf",
+        "firm_name": "Amazon Web Services, Inc.",
+        "client_name": "Ivan Handryks Sitanaya",
+        "invoice_date": "2025-04-01 00:00:00",
+        "due_date": "2025-04-01 00:00:00",
+        "items": [
+            {
+                "item_name": "AWS Data Transfer",
+                "item_desc": "Charges",
+                "item_qty": 0,
+                "item_price": 0
+            },
+            {
+                "item_name": "Amazon Elastic Compute Cloud",
+                "item_desc": "Charges",
+                "item_qty": 1,
+                "item_price": 94.88
+            },
+            {
+                "item_name": "Amazon Virtual Private Cloud",
+                "item_desc": "Charges",
+                "item_qty": 1,
+                "item_price": 6.16
+            },
+            {
+                "item_name": "Amazon Route 53",
+                "item_desc": "Charges",
+                "item_qty": 1,
+                "item_price": 0.51
+            }
+        ],
+        "tax": [
+            {
+                "tax_type": "VAT",
+                "tax_amount": 11.17
+            }
+        ],
+        "total_invoice": 112.72,
+        "currency": "USD"
+    },
+    {
+        "invoice_number": "BLD-7783",
+        "status": "paid",
+        "id": "a1b2c3d4-e79a-401e-b813-3b7a7d3a94c8",
+        "created_at": "2025-05-10 10:30:45",
+        "updated_at": "2025-05-12 14:20:15",
+        "deleted_at": null,
+        "class_type": "INV",
+        "cloud_url": "https://res.cloudinary.com/dvhs3c8t4/image/upload/v1747205000/xyswq9kjnbftvmlpozru.pdf",
+        "firm_name": "BuildRight Construction",
+        "client_name": "Urban Development LLC",
+        "invoice_date": "2025-03-15 00:00:00",
+        "due_date": "2025-04-05 00:00:00",
+        "items": [
+            {
+                "item_name": "Concrete Delivery (10 cu yd)",
+                "item_desc": "4000 PSI mix",
+                "item_qty": 4,
+                "item_price": 850
+            },
+            {
+                "item_name": "Rebar Installation",
+                "item_desc": "#5 grade 60",
+                "item_qty": 1200,
+                "item_price": 1.25
+            }
+        ],
+        "tax": [
+            {
+                "tax_type": "Tax (7.5%)",
+                "tax_amount": 382.5
+            }
+        ],
+        "total_invoice": 5482.5,
+        "currency": "USD"
+    },
+    {
+        "invoice_number": "MED-4456",
+        "status": "overdue",
+        "id": "e5f6g7h8-3272-414d-afc1-0445d3a3dce0",
+        "created_at": "2025-04-28 09:15:22",
+        "updated_at": "2025-05-15 08:45:33",
+        "deleted_at": null,
+        "class_type": "INV",
+        "cloud_url": "https://res.cloudinary.com/dvhs3c8t4/image/upload/v1747205111/qwertyuiopasdfghjklz.pdf",
+        "firm_name": "MediCare Equipment",
+        "client_name": "City General Hospital",
+        "invoice_date": "2025-04-01 00:00:00",
+        "due_date": "2025-04-15 00:00:00",
+        "items": [
+            {
+                "item_name": "Portable X-Ray Machine",
+                "item_desc": "Model MX-2000",
+                "item_qty": 2,
+                "item_price": 12500
+            },
+            {
+                "item_name": "Patient Monitoring System",
+                "item_desc": "5-parameter",
+                "item_qty": 5,
+                "item_price": 3200
+            }
+        ],
+        "tax": [
+            {
+                "tax_type": "Tax Exempt",
+                "tax_amount": 0
+            }
+        ],
+        "total_invoice": 41000,
+        "currency": "USD"
+    },
+    {
+        "invoice_number": "F&B-9921",
+        "status": "pending",
+        "id": "i9j0k1l2-d578-47b4-b6e3-42f331b8f2c0",
+        "created_at": "2025-05-14 16:45:10",
+        "updated_at": "2025-05-14 16:45:10",
+        "deleted_at": null,
+        "class_type": "INV",
+        "cloud_url": "https://res.cloudinary.com/dvhs3c8t4/image/upload/v1747205222/mnbvcxzlkjhgfdsapoiu.png",
+        "firm_name": "Gourmet Catering Co.",
+        "client_name": "Tech Summit 2025",
+        "invoice_date": "2025-05-10 00:00:00",
+        "due_date": "2025-05-25 00:00:00",
+        "items": [
+            {
+                "item_name": "Buffet Service (per person)",
+                "item_desc": "Premium package",
+                "item_qty": 250,
+                "item_price": 45
+            },
+            {
+                "item_name": "Beverage Station",
+                "item_desc": "Unlimited refills",
+                "item_qty": 1,
+                "item_price": 1200
+            }
+        ],
+        "tax": [
+            {
+                "tax_type": "Tax (8.25%)",
+                "tax_amount": 953.25
+            }
+        ],
+        "total_invoice": 12453.25,
+        "currency": "USD"
+    },
+    {
+        "invoice_number": "EDU-3345",
+        "status": "paid",
+        "id": "m3n4o5p6-020e-4aeb-94cf-9c901f7dd60f",
+        "created_at": "2025-03-01 11:20:33",
+        "updated_at": "2025-03-05 14:10:45",
+        "deleted_at": null,
+        "class_type": "INV",
+        "cloud_url": "https://res.cloudinary.com/dvhs3c8t4/image/upload/v1747205333/poiuytrewqlkjhgfdsam.pdf",
+        "firm_name": "EduTech Solutions",
+        "client_name": "State University System",
+        "invoice_date": "2025-02-15 00:00:00",
+        "due_date": "2025-03-01 00:00:00",
+        "items": [
+            {
+                "item_name": "Learning Management System",
+                "item_desc": "Annual license",
+                "item_qty": 1,
+                "item_price": 25000
+            },
+            {
+                "item_name": "Training Sessions",
+                "item_desc": "On-site",
+                "item_qty": 10,
+                "item_price": 1200
+            }
+        ],
+        "tax": [
+            {
+                "tax_type": "Tax (6%)",
+                "tax_amount": 2220
+            }
+        ],
+        "total_invoice": 39220,
+        "currency": "USD"
+    },
+    {
+        "invoice_number": "TRVL-6789",
+        "status": "pending",
+        "id": "q7r8s9t0-4060-4931-a0b2-f722363ca679",
+        "created_at": "2025-05-12 13:40:15",
+        "updated_at": "2025-05-12 13:40:15",
+        "deleted_at": null,
+        "class_type": "INV",
+        "cloud_url": "https://res.cloudinary.com/dvhs3c8t4/image/upload/v1747205444/lkjhgfdsaqwertyuiopm.png",
+        "firm_name": "Global Travel Partners",
+        "client_name": "Executive Business Corp",
+        "invoice_date": "2025-05-05 00:00:00",
+        "due_date": "2025-05-20 00:00:00",
+        "items": [
+            {
+                "item_name": "Business Class Airfare",
+                "item_desc": "JFK to LHR",
+                "item_qty": 4,
+                "item_price": 3200
+            },
+            {
+                "item_name": "5-Star Hotel Accommodation",
+                "item_desc": "7 nights",
+                "item_qty": 2,
+                "item_price": 2800
+            }
+        ],
+        "tax": [
+            {
+                "tax_type": "Tax (5.5%)",
+                "tax_amount": 1012
+            }
+        ],
+        "total_invoice": 19412,
+        "currency": "USD"
+    },
+    {
+        "invoice_number": "IT-7890",
+        "status": "paid",
+        "id": "u1v2w3x4-e79a-401e-b813-3b7a7d3a94c8",
+        "created_at": "2025-04-20 08:30:45",
+        "updated_at": "2025-04-25 16:20:30",
+        "deleted_at": null,
+        "class_type": "INV",
+        "cloud_url": "https://res.cloudinary.com/dvhs3c8t4/image/upload/v1747205555/mnbvcxzasdfghjklpoiu.pdf",
+        "firm_name": "TechSupport Pro",
+        "client_name": "Lawson & Partners LLP",
+        "invoice_date": "2025-04-01 00:00:00",
+        "due_date": "2025-04-15 00:00:00",
+        "items": [
+            {
+                "item_name": "Network Security Audit",
+                "item_desc": "Comprehensive assessment",
+                "item_qty": 1,
+                "item_price": 4500
+            },
+            {
+                "item_name": "Emergency Support Hours",
+                "item_desc": "After-hours",
+                "item_qty": 8,
+                "item_price": 195
+            }
+        ],
+        "tax": [
+            {
+                "tax_type": "Tax (6.5%)",
+                "tax_amount": 338.55
+            }
+        ],
+        "total_invoice": 5558.55,
+        "currency": "USD"
+    },
+    {
+        "invoice_number": "EVNT-4567",
+        "status": "pending",
+        "id": "y5z6a7b8-3272-414d-afc1-0445d3a3dce0",
+        "created_at": "2025-05-11 14:25:10",
+        "updated_at": "2025-05-11 14:25:10",
+        "deleted_at": null,
+        "class_type": "INV",
+        "cloud_url": "https://res.cloudinary.com/dvhs3c8t4/image/upload/v1747205666/qwertyuioplkjhgfdsamn.png",
+        "firm_name": "Premier Events Group",
+        "client_name": "Neon Digital Marketing",
+        "invoice_date": "2025-05-01 00:00:00",
+        "due_date": "2025-05-15 00:00:00",
+        "items": [
+            {
+                "item_name": "Conference Venue Rental",
+                "item_desc": "3 days",
+                "item_qty": 1,
+                "item_price": 12500
+            },
+            {
+                "item_name": "AV Equipment Package",
+                "item_desc": "Full setup",
+                "item_qty": 1,
+                "item_price": 4500
+            }
+        ],
+        "tax": [
+            {
+                "tax_type": "Tax (7%)",
+                "tax_amount": 1190
+            }
+        ],
+        "total_invoice": 18190,
+        "currency": "USD"
+    },
+    {
+        "invoice_number": "AUTO-2234",
+        "status": "overdue",
+        "id": "c9d0e1f2-d578-47b4-b6e3-42f331b8f2c0",
+        "created_at": "2025-04-15 10:40:20",
+        "updated_at": "2025-05-10 09:30:15",
+        "deleted_at": null,
+        "class_type": "INV",
+        "cloud_url": "https://res.cloudinary.com/dvhs3c8t4/image/upload/v1747205777/lkjhgfdsamnbvcxzpoiuq.pdf",
+        "firm_name": "Precision Auto Works",
+        "client_name": "Metro Taxi Fleet",
+        "invoice_date": "2025-04-01 00:00:00",
+        "due_date": "2025-04-15 00:00:00",
+        "items": [
+            {
+                "item_name": "Engine Overhaul",
+                "item_desc": "V6 3.0L",
+                "item_qty": 3,
+                "item_price": 2200
+            },
+            {
+                "item_name": "Brake System Replacement",
+                "item_desc": "Full set",
+                "item_qty": 5,
+                "item_price": 850
+            }
+        ],
+        "tax": [
+            {
+                "tax_type": "Tax (6.25%)",
+                "tax_amount": 834.38
+            }
+        ],
+        "total_invoice": 13384.38,
+        "currency": "USD"
+    },
+    {
+        "invoice_number": "WEB-5566",
+        "status": "paid",
+        "id": "g3h4i5j6-020e-4aeb-94cf-9c901f7dd60f",
+        "created_at": "2025-03-10 09:15:40",
+        "updated_at": "2025-03-12 11:20:30",
+        "deleted_at": null,
+        "class_type": "INV",
+        "cloud_url": "https://res.cloudinary.com/dvhs3c8t4/image/upload/v1747205888/poiuytrewqlkjhgfdsamn.png",
+        "firm_name": "WebCraft Studios",
+        "client_name": "Bloom Boutique",
+        "invoice_date": "2025-03-01 00:00:00",
+        "due_date": "2025-03-15 00:00:00",
+        "items": [
+            {
+                "item_name": "E-commerce Website Development",
+                "item_desc": "Custom design",
+                "item_qty": 1,
+                "item_price": 7500
+            },
+            {
+                "item_name": "SEO Setup",
+                "item_desc": "Initial configuration",
+                "item_qty": 1,
+                "item_price": 1200
+            }
+        ],
+        "tax": [
+            {
+                "tax_type": "Tax (6%)",
+                "tax_amount": 522
+            }
+        ],
+        "total_invoice": 9222,
+        "currency": "USD"
+    },
+    {
+        "invoice_number": "CONS-7788",
+        "status": "pending",
+        "id": "k7l8m9n0-4060-4931-a0b2-f722363ca679",
+        "created_at": "2025-05-13 15:10:25",
+        "updated_at": "2025-05-13 15:10:25",
+        "deleted_at": null,
+        "class_type": "INV",
+        "cloud_url": "https://res.cloudinary.com/dvhs3c8t4/image/upload/v1747205999/qwertyuioplkjhgfdsamnb.pdf",
+        "firm_name": "Green Earth Consulting",
+        "client_name": "City Planning Department",
+        "invoice_date": "2025-05-05 00:00:00",
+        "due_date": "2025-05-20 00:00:00",
+        "items": [
+            {
+                "item_name": "Environmental Impact Study",
+                "item_desc": "Phase I",
+                "item_qty": 1,
+                "item_price": 18500
+            },
+            {
+                "item_name": "Community Survey",
+                "item_desc": "500 respondents",
+                "item_qty": 1,
+                "item_price": 7500
+            }
+        ],
+        "tax": [
+            {
+                "tax_type": "Tax Exempt",
+                "tax_amount": 0
+            }
+        ],
+        "total_invoice": 26000,
+        "currency": "USD"
+    }
+]

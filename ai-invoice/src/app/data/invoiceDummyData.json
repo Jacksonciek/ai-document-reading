@@ -1,0 +1,286 @@
+[
+  {
+    "firm": "Visionary Solutions",
+    "client": "Green Energy Solutions",
+    "invoiceNumber": "INV-1020",
+    "date": "2025-05-20T00:00:00",
+    "dueDate": "2025-06-03T00:00:00",
+    "items": [
+      {
+        "name": "App Design",
+        "description": "UI/UX Design for Mobile Application",
+        "quantity": 9,
+        "unitPrice": 496.88,
+        "total": 4471.92
+      },
+      {
+        "name": "App Development",
+        "description": "Frontend Development",
+        "quantity": 3,
+        "unitPrice": 368.77,
+        "total": 1106.31
+      },
+      {
+        "name": "Consulting",
+        "description": "Consulting Hours",
+        "quantity": 3,
+        "unitPrice": 309.84,
+        "total": 929.52
+      },
+      {
+        "name": "Support",
+        "description": "Follow-up Support",
+        "quantity": 6,
+        "unitPrice": 200.7,
+        "total": 1204.2
+      }
+    ],
+    "subtotal": 7711.95,
+    "taxRate": 13,
+    "taxAmount": 1002.55,
+    "totalAmount": 8714.5
+  },
+  {
+    "firm": "Tech Solutions Inc",
+    "client": "Acme Corporation",
+    "invoiceNumber": "INV-1021",
+    "date": "2025-05-10T00:00:00",
+    "dueDate": "2025-05-24T00:00:00",
+    "items": [
+      {
+        "name": "Website Redesign",
+        "description": "Complete website overhaul",
+        "quantity": 1,
+        "unitPrice": 3500,
+        "total": 3500
+      },
+      {
+        "name": "SEO Services",
+        "description": "Search engine optimization",
+        "quantity": 10,
+        "unitPrice": 150,
+        "total": 1500
+      }
+    ],
+    "subtotal": 5000,
+    "taxRate": 7,
+    "taxAmount": 350,
+    "totalAmount": 5350
+  },
+  {
+    "firm": "Visionary Solutions",
+    "client": "Ocean Blue Research",
+    "invoiceNumber": "INV-1022",
+    "date": "2025-04-30T00:00:00",
+    "dueDate": "2025-05-14T00:00:00",
+    "items": [
+      {
+        "name": "Data Analysis",
+        "description": "Research data processing",
+        "quantity": 40,
+        "unitPrice": 95,
+        "total": 3800
+      },
+      {
+        "name": "Report Generation",
+        "description": "Comprehensive analytics report",
+        "quantity": 1,
+        "unitPrice": 1200,
+        "total": 1200
+      }
+    ],
+    "subtotal": 5000,
+    "taxRate": 10,
+    "taxAmount": 500,
+    "totalAmount": 5500
+  },
+  {
+    "firm": "Creative Designs",
+    "client": "Mountain View Resorts",
+    "invoiceNumber": "INV-1023",
+    "date": "2025-05-05T00:00:00",
+    "dueDate": "2025-05-19T00:00:00",
+    "items": [
+      {
+        "name": "Logo Design",
+        "description": "Company rebrand package",
+        "quantity": 1,
+        "unitPrice": 2500,
+        "total": 2500
+      },
+      {
+        "name": "Marketing Materials",
+        "description": "Brochures and business cards",
+        "quantity": 1,
+        "unitPrice": 1800,
+        "total": 1800
+      }
+    ],
+    "subtotal": 4300,
+    "taxRate": 8.5,
+    "taxAmount": 365.5,
+    "totalAmount": 4665.5
+  },
+  {
+    "firm": "Visionary Solutions",
+    "client": "Quantum Technologies",
+    "invoiceNumber": "INV-1024",
+    "date": "2025-05-15T00:00:00",
+    "dueDate": "2025-05-29T00:00:00",
+    "items": [
+      {
+        "name": "Cloud Migration",
+        "description": "Server migration to cloud",
+        "quantity": 1,
+        "unitPrice": 4500,
+        "total": 4500
+      },
+      {
+        "name": "Staff Training",
+        "description": "New system training sessions",
+        "quantity": 3,
+        "unitPrice": 800,
+        "total": 2400
+      }
+    ],
+    "subtotal": 6900,
+    "taxRate": 9,
+    "taxAmount": 621,
+    "totalAmount": 7521
+  },
+  {
+    "firm": "Tech Innovators",
+    "client": "Global Retail Corp",
+    "invoiceNumber": "INV-2045",
+    "date": "2025-05-10T00:00:00",
+    "dueDate": "2025-05-25T00:00:00",
+    "items": [
+      {
+        "name": "Website Redesign",
+        "description": "E-commerce platform redesign",
+        "quantity": 1,
+        "unitPrice": 5000.00,
+        "total": 5000.00
+      },
+      {
+        "name": "SEO Optimization",
+        "description": "Search engine optimization",
+        "quantity": 1,
+        "unitPrice": 1200.00,
+        "total": 1200.00
+      }
+    ],
+    "subtotal": 6200.00,
+    "taxRate": 10,
+    "taxAmount": 620.00,
+    "totalAmount": 6820.00
+  },
+  {
+    "firm": "Creative Solutions",
+    "client": "Health Innovations Inc",
+    "invoiceNumber": "INV-3078",
+    "date": "2025-05-05T00:00:00",
+    "dueDate": "2025-05-19T00:00:00",
+    "items": [
+      {
+        "name": "Brand Identity",
+        "description": "Logo and brand guidelines",
+        "quantity": 1,
+        "unitPrice": 3500.00,
+        "total": 3500.00
+      },
+      {
+        "name": "Marketing Materials",
+        "description": "Digital marketing assets",
+        "quantity": 1,
+        "unitPrice": 2200.00,
+        "total": 2200.00
+      }
+    ],
+    "subtotal": 5700.00,
+    "taxRate": 11,
+    "taxAmount": 627.00,
+    "totalAmount": 6327.00
+  },
+  {
+    "firm": "Data Systems Ltd",
+    "client": "Financial Services Co",
+    "invoiceNumber": "INV-4092",
+    "date": "2025-04-28T00:00:00",
+    "dueDate": "2025-05-28T00:00:00",
+    "items": [
+      {
+        "name": "Data Analytics Platform",
+        "description": "Custom analytics solution",
+        "quantity": 1,
+        "unitPrice": 12000.00,
+        "total": 12000.00
+      },
+      {
+        "name": "Staff Training",
+        "description": "Training sessions for staff",
+        "quantity": 5,
+        "unitPrice": 800.00,
+        "total": 4000.00
+      }
+    ],
+    "subtotal": 16000.00,
+    "taxRate": 12,
+    "taxAmount": 1920.00,
+    "totalAmount": 17920.00
+  },
+  {
+    "firm": "Cloud Services Pro",
+    "client": "Education Systems Inc",
+    "invoiceNumber": "INV-5123",
+    "date": "2025-05-01T00:00:00",
+    "dueDate": "2025-05-15T00:00:00",
+    "items": [
+      {
+        "name": "Cloud Migration",
+        "description": "Migration of legacy systems",
+        "quantity": 1,
+        "unitPrice": 8500.00,
+        "total": 8500.00
+      },
+      {
+        "name": "Maintenance Contract",
+        "description": "3-month support contract",
+        "quantity": 3,
+        "unitPrice": 1200.00,
+        "total": 3600.00
+      }
+    ],
+    "subtotal": 12100.00,
+    "taxRate": 10,
+    "taxAmount": 1210.00,
+    "totalAmount": 13310.00
+  },
+  {
+    "firm": "Security Experts",
+    "client": "Government Agency",
+    "invoiceNumber": "INV-6234",
+    "date": "2025-04-15T00:00:00",
+    "dueDate": "2025-05-15T00:00:00",
+    "items": [
+      {
+        "name": "Security Audit",
+        "description": "Comprehensive security assessment",
+        "quantity": 1,
+        "unitPrice": 15000.00,
+        "total": 15000.00
+      },
+      {
+        "name": "Vulnerability Fixes",
+        "description": "Critical vulnerability remediation",
+        "quantity": 1,
+        "unitPrice": 7500.00,
+        "total": 7500.00
+      }
+    ],
+    "subtotal": 22500.00,
+    "taxRate": 8,
+    "taxAmount": 1800.00,
+    "totalAmount": 24300.00
+  }
+]

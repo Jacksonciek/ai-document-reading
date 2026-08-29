@@ -1,0 +1,1063 @@
+[
+    {
+        "id": "25e48fa5-f3d9-4934-ad19-2f599cf308e6",
+        "created_at": "2025-04-24T02:13:14",
+        "updated_at": "2024-04-24T02:43:55",
+        "deleted_at": null,
+        "class_type": "business",
+        "cloud_url": "https://cloud.example.com/document/fc2aed0a-f80b-46fb-ab39-0aed56af82ec",
+        "account_holder": "Bob",
+        "account_number": "ACCT402702",
+        "account_type": "Checking",
+        "statement_period_start": "2024-09-15T04:59:26",
+        "statement_period_end": "2025-01-25T03:42:33",
+        "opening_balance": 6158.84,
+        "closing_balance": 7696.41,
+        "payment_method": "Credit Card",
+        "transactions": [
+            {
+                "date": "2025-05-01T00:00:00",
+                "description": "Opening Balance",
+                "reference_number": null,
+                "debit": null,
+                "credit": null,
+                "balance": 6158.84
+            },
+            {
+                "date": "2025-05-02T00:00:00",
+                "description": "Paycheck Deposit",
+                "reference_number": null,
+                "debit": null,
+                "credit": 1335.76,
+                "balance": 7494.6
+            },
+            {
+                "date": "2025-05-03T00:00:00",
+                "description": "Grocery Store \u2013 FreshMart",
+                "reference_number": null,
+                "debit": 24.94,
+                "credit": null,
+                "balance": 7469.66
+            },
+            {
+                "date": "2025-05-04T00:00:00",
+                "description": "Restaurant \u2013 The Italian Place",
+                "reference_number": null,
+                "debit": 105.66,
+                "credit": null,
+                "balance": 7364.0
+            },
+            {
+                "date": "2025-05-05T00:00:00",
+                "description": "ATM Withdrawal",
+                "reference_number": null,
+                "debit": 49.51,
+                "credit": null,
+                "balance": 7314.49
+            },
+            {
+                "date": "2025-05-06T00:00:00",
+                "description": "Utility Bill \u2013 City Electricity",
+                "reference_number": null,
+                "debit": 198.66,
+                "credit": null,
+                "balance": 7115.83
+            },
+            {
+                "date": "2025-05-07T00:00:00",
+                "description": "Refund \u2013 Online Retailer",
+                "reference_number": null,
+                "debit": null,
+                "credit": 378.27,
+                "balance": 7494.1
+            },
+            {
+                "date": "2025-05-08T00:00:00",
+                "description": "Transfer to Savings Account",
+                "reference_number": null,
+                "debit": 122.66,
+                "credit": null,
+                "balance": 7371.44
+            },
+            {
+                "date": "2025-05-09T00:00:00",
+                "description": "Interest Earned",
+                "reference_number": null,
+                "debit": null,
+                "credit": 510.47,
+                "balance": 7881.91
+            },
+            {
+                "date": "2025-05-10T00:00:00",
+                "description": "Mobile Payment \u2013 RideShare App",
+                "reference_number": null,
+                "debit": 185.5,
+                "credit": null,
+                "balance": 7696.41
+            }
+        ],
+        "currency": "EUR"
+    },
+    {
+        "id": "0b78b615-744c-4aa7-97c1-f4adcdf2a896",
+        "created_at": "2025-02-24T18:00:05",
+        "updated_at": "2025-02-11T03:22:23",
+        "deleted_at": null,
+        "class_type": "joint",
+        "cloud_url": "https://cloud.example.com/document/7bbc002c-c221-4d9d-8c2a-cb166aa1d4ca",
+        "account_holder": "Dana",
+        "account_number": "ACCT920575",
+        "account_type": "Checking",
+        "statement_period_start": "2024-04-02T16:27:28",
+        "statement_period_end": "2024-11-26T19:18:32",
+        "opening_balance": 7465.36,
+        "closing_balance": 9454.43,
+        "payment_method": "Debit Card",
+        "transactions": [
+            {
+                "date": "2025-05-08T00:00:00",
+                "description": "Transfer to Savings Account",
+                "reference_number": null,
+                "debit": 42.36,
+                "credit": null,
+                "balance": 9239.04
+            },
+            {
+                "date": "2025-05-09T00:00:00",
+                "description": "Interest Earned",
+                "reference_number": null,
+                "debit": null,
+                "credit": 235.69,
+                "balance": 9474.73
+            },
+            {
+                "date": "2025-05-10T00:00:00",
+                "description": "Mobile Payment \u2013 RideShare App",
+                "reference_number": null,
+                "debit": 20.3,
+                "credit": null,
+                "balance": 9454.43
+            }
+        ],
+        "currency": "EUR"
+    },
+    {
+        "id": "3fbaff20-a998-4590-9287-8b005ff3ae8b",
+        "created_at": "2024-12-03T23:28:24",
+        "updated_at": "2025-03-13T11:46:36",
+        "deleted_at": null,
+        "class_type": "joint",
+        "cloud_url": "https://cloud.example.com/document/47c30fd3-15eb-442e-a629-7ce451421777",
+        "account_holder": "Eve",
+        "account_number": "ACCT204969",
+        "account_type": "Savings",
+        "statement_period_start": "2024-08-07T12:26:36",
+        "statement_period_end": "2025-03-08T05:21:05",
+        "opening_balance": 8654.34,
+        "closing_balance": 11654.55,
+        "payment_method": "Credit Card",
+        "transactions": [
+            {
+                "date": "2025-05-01T00:00:00",
+                "description": "Opening Balance",
+                "reference_number": null,
+                "debit": null,
+                "credit": null,
+                "balance": 8654.34
+            },
+            {
+                "date": "2025-05-10T00:00:00",
+                "description": "Mobile Payment \u2013 RideShare App",
+                "reference_number": null,
+                "debit": 64.51,
+                "credit": null,
+                "balance": 11654.55
+            }
+        ],
+        "currency": "JPY"
+    },
+    {
+        "id": "3d8b26ea-4863-4f25-8c7e-9ee7e3192a74",
+        "created_at": "2024-09-13T16:27:28",
+        "updated_at": "2024-01-07T16:27:50",
+        "deleted_at": null,
+        "class_type": "joint",
+        "cloud_url": "https://cloud.example.com/document/439ad948-d173-42dc-87ff-94759d073761",
+        "account_holder": "Dana",
+        "account_number": "ACCT826399",
+        "account_type": "Savings",
+        "statement_period_start": "2024-03-17T18:21:33",
+        "statement_period_end": "2024-08-20T20:19:02",
+        "opening_balance": 7095.42,
+        "closing_balance": 12143.81,
+        "payment_method": "Debit Card",
+        "transactions": [
+            {
+                "date": "2025-05-01T00:00:00",
+                "description": "Opening Balance",
+                "reference_number": null,
+                "debit": null,
+                "credit": null,
+                "balance": 7095.42
+            },
+            {
+                "date": "2025-05-02T00:00:00",
+                "description": "Paycheck Deposit",
+                "reference_number": null,
+                "debit": null,
+                "credit": 1627.73,
+                "balance": 8723.15
+            },
+            {
+                "date": "2025-05-03T00:00:00",
+                "description": "Grocery Store \u2013 FreshMart",
+                "reference_number": null,
+                "debit": 133.54,
+                "credit": null,
+                "balance": 8589.61
+            },
+            {
+                "date": "2025-05-04T00:00:00",
+                "description": "Restaurant \u2013 The Italian Place",
+                "reference_number": null,
+                "debit": 134.35,
+                "credit": null,
+                "balance": 8455.26
+            },
+            {
+                "date": "2025-05-05T00:00:00",
+                "description": "ATM Withdrawal",
+                "reference_number": null,
+                "debit": 98.9,
+                "credit": null,
+                "balance": 8356.36
+            },
+            {
+                "date": "2025-05-06T00:00:00",
+                "description": "Utility Bill \u2013 City Electricity",
+                "reference_number": null,
+                "debit": 140.95,
+                "credit": null,
+                "balance": 8215.41
+            },
+            {
+                "date": "2025-05-07T00:00:00",
+                "description": "Refund \u2013 Online Retailer",
+                "reference_number": null,
+                "debit": null,
+                "credit": 1855.1,
+                "balance": 10070.51
+            },
+            {
+                "date": "2025-05-08T00:00:00",
+                "description": "Transfer to Savings Account",
+                "reference_number": null,
+                "debit": 106.24,
+                "credit": null,
+                "balance": 9964.27
+            },
+            {
+                "date": "2025-05-09T00:00:00",
+                "description": "Interest Earned",
+                "reference_number": null,
+                "debit": null,
+                "credit": 2220.5,
+                "balance": 12184.77
+            },
+            {
+                "date": "2025-05-10T00:00:00",
+                "description": "Mobile Payment \u2013 RideShare App",
+                "reference_number": null,
+                "debit": 40.96,
+                "credit": null,
+                "balance": 12143.81
+            }
+        ],
+        "currency": "USD"
+    },
+    {
+        "id": "c1f533fa-3973-46e0-8b0f-02d3fd25f8dd",
+        "created_at": "2025-04-01T18:11:20",
+        "updated_at": "2024-04-10T09:56:23",
+        "deleted_at": null,
+        "class_type": "joint",
+        "cloud_url": "https://cloud.example.com/document/56583f5a-efa5-449e-b1b9-b7199a68ffd8",
+        "account_holder": "Dana",
+        "account_number": "ACCT393997",
+        "account_type": "Savings",
+        "statement_period_start": "2025-02-09T22:31:50",
+        "statement_period_end": "2025-03-08T00:14:31",
+        "opening_balance": 9016.06,
+        "closing_balance": 12484.2,
+        "payment_method": "Bank Transfer",
+        "transactions": [
+            {
+                "date": "2025-05-01T00:00:00",
+                "description": "Opening Balance",
+                "reference_number": null,
+                "debit": null,
+                "credit": null,
+                "balance": 9016.06
+            },
+            {
+                "date": "2025-05-05T00:00:00",
+                "description": "ATM Withdrawal",
+                "reference_number": null,
+                "debit": 61.08,
+                "credit": null,
+                "balance": 11057.37
+            },
+            {
+                "date": "2025-05-06T00:00:00",
+                "description": "Utility Bill \u2013 City Electricity",
+                "reference_number": null,
+                "debit": 68.72,
+                "credit": null,
+                "balance": 10988.65
+            },
+            {
+                "date": "2025-05-07T00:00:00",
+                "description": "Refund \u2013 Online Retailer",
+                "reference_number": null,
+                "debit": null,
+                "credit": 453.23,
+                "balance": 11441.88
+            },
+            {
+                "date": "2025-05-08T00:00:00",
+                "description": "Transfer to Savings Account",
+                "reference_number": null,
+                "debit": 105.09,
+                "credit": null,
+                "balance": 11336.79
+            },
+            {
+                "date": "2025-05-09T00:00:00",
+                "description": "Interest Earned",
+                "reference_number": null,
+                "debit": null,
+                "credit": 1290.55,
+                "balance": 12627.34
+            },
+            {
+                "date": "2025-05-10T00:00:00",
+                "description": "Mobile Payment \u2013 RideShare App",
+                "reference_number": null,
+                "debit": 143.14,
+                "credit": null,
+                "balance": 12484.2
+            }
+        ],
+        "currency": "USD"
+    },
+    {
+        "id": "298aaed6-f6cb-4afb-8e4e-2ec488497e13",
+        "created_at": "2025-01-11T03:42:16",
+        "updated_at": "2024-05-06T11:16:43",
+        "deleted_at": null,
+        "class_type": "business",
+        "cloud_url": "https://cloud.example.com/document/65362fcf-d9a5-4a47-8534-dec8c6aef4bf",
+        "account_holder": "Alice",
+        "account_number": "ACCT479482",
+        "account_type": "Checking",
+        "statement_period_start": "2024-02-08T14:57:19",
+        "statement_period_end": "2024-12-25T11:09:19",
+        "opening_balance": 8878.25,
+        "closing_balance": 12401.66,
+        "payment_method": "Bank Transfer",
+        "transactions": [
+            {
+                "date": "2025-05-04T00:00:00",
+                "description": "Restaurant \u2013 The Italian Place",
+                "reference_number": null,
+                "debit": 93.05,
+                "credit": null,
+                "balance": 9122.75
+            },
+            {
+                "date": "2025-05-05T00:00:00",
+                "description": "ATM Withdrawal",
+                "reference_number": null,
+                "debit": 34.75,
+                "credit": null,
+                "balance": 9088.0
+            },
+            {
+                "date": "2025-05-06T00:00:00",
+                "description": "Utility Bill \u2013 City Electricity",
+                "reference_number": null,
+                "debit": 178.35,
+                "credit": null,
+                "balance": 8909.65
+            },
+            {
+                "date": "2025-05-07T00:00:00",
+                "description": "Refund \u2013 Online Retailer",
+                "reference_number": null,
+                "debit": null,
+                "credit": 1449.8,
+                "balance": 10359.45
+            },
+            {
+                "date": "2025-05-08T00:00:00",
+                "description": "Transfer to Savings Account",
+                "reference_number": null,
+                "debit": 150.35,
+                "credit": null,
+                "balance": 10209.1
+            },
+            {
+                "date": "2025-05-09T00:00:00",
+                "description": "Interest Earned",
+                "reference_number": null,
+                "debit": null,
+                "credit": 2273.5,
+                "balance": 12482.6
+            },
+            {
+                "date": "2025-05-10T00:00:00",
+                "description": "Mobile Payment \u2013 RideShare App",
+                "reference_number": null,
+                "debit": 80.94,
+                "credit": null,
+                "balance": 12401.66
+            }
+        ],
+        "currency": "IDR"
+    },
+    {
+        "id": "db292aa0-2074-4a51-b55d-6203c8ee7d99",
+        "created_at": "2024-11-19T17:59:32",
+        "updated_at": "2024-03-27T18:15:34",
+        "deleted_at": null,
+        "class_type": "personal",
+        "cloud_url": "https://cloud.example.com/document/a7c520d2-ff05-4110-bd09-4451cc8bdc8b",
+        "account_holder": "Charlie",
+        "account_number": "ACCT607211",
+        "account_type": "Checking",
+        "statement_period_start": "2024-10-28T03:27:18",
+        "statement_period_end": "2024-11-03T03:41:01",
+        "opening_balance": 1808.68,
+        "closing_balance": 4598.44,
+        "payment_method": "Bank Transfer",
+        "transactions": [
+            {
+                "date": "2025-05-01T00:00:00",
+                "description": "Opening Balance",
+                "reference_number": null,
+                "debit": null,
+                "credit": null,
+                "balance": 1808.68
+            },
+            {
+                "date": "2025-05-02T00:00:00",
+                "description": "Paycheck Deposit",
+                "reference_number": null,
+                "debit": null,
+                "credit": 160.18,
+                "balance": 1968.86
+            },
+            {
+                "date": "2025-05-03T00:00:00",
+                "description": "Grocery Store \u2013 FreshMart",
+                "reference_number": null,
+                "debit": 58.33,
+                "credit": null,
+                "balance": 1910.53
+            },
+            {
+                "date": "2025-05-04T00:00:00",
+                "description": "Restaurant \u2013 The Italian Place",
+                "reference_number": null,
+                "debit": 71.0,
+                "credit": null,
+                "balance": 1839.53
+            },
+            {
+                "date": "2025-05-05T00:00:00",
+                "description": "ATM Withdrawal",
+                "reference_number": null,
+                "debit": 129.79,
+                "credit": null,
+                "balance": 1709.74
+            },
+            {
+                "date": "2025-05-06T00:00:00",
+                "description": "Utility Bill \u2013 City Electricity",
+                "reference_number": null,
+                "debit": 68.12,
+                "credit": null,
+                "balance": 1641.62
+            },
+            {
+                "date": "2025-05-07T00:00:00",
+                "description": "Refund \u2013 Online Retailer",
+                "reference_number": null,
+                "debit": null,
+                "credit": 2066.95,
+                "balance": 3708.57
+            }
+        ],
+        "currency": "IDR"
+    },
+    {
+        "id": "635905a8-a006-4fff-9b45-1a9dc2897a4c",
+        "created_at": "2025-03-17T03:54:39",
+        "updated_at": "2025-01-22T05:24:31",
+        "deleted_at": null,
+        "class_type": "personal",
+        "cloud_url": "https://cloud.example.com/document/0af62b1c-e678-457d-b350-a24b31d594c0",
+        "account_holder": "Charlie",
+        "account_number": "ACCT211828",
+        "account_type": "Savings",
+        "statement_period_start": "2024-11-23T09:28:48",
+        "statement_period_end": "2024-12-01T14:20:28",
+        "opening_balance": 7636.33,
+        "closing_balance": 11280.62,
+        "payment_method": "Credit Card",
+        "transactions": [
+            {
+                "date": "2025-05-01T00:00:00",
+                "description": "Opening Balance",
+                "reference_number": null,
+                "debit": null,
+                "credit": null,
+                "balance": 7636.33
+            },
+            {
+                "date": "2025-05-02T00:00:00",
+                "description": "Paycheck Deposit",
+                "reference_number": null,
+                "debit": null,
+                "credit": 913.53,
+                "balance": 8549.86
+            },
+            {
+                "date": "2025-05-08T00:00:00",
+                "description": "Transfer to Savings Account",
+                "reference_number": null,
+                "debit": 145.77,
+                "credit": null,
+                "balance": 8992.37
+            },
+            {
+                "date": "2025-05-09T00:00:00",
+                "description": "Interest Earned",
+                "reference_number": null,
+                "debit": null,
+                "credit": 2341.98,
+                "balance": 11334.35
+            },
+            {
+                "date": "2025-05-10T00:00:00",
+                "description": "Mobile Payment \u2013 RideShare App",
+                "reference_number": null,
+                "debit": 53.73,
+                "credit": null,
+                "balance": 11280.62
+            }
+        ],
+        "currency": "USD"
+    },
+    {
+        "id": "db64e888-f48f-4314-b398-70d1400964f1",
+        "created_at": "2024-03-23T01:37:26",
+        "updated_at": "2024-06-06T17:58:53",
+        "deleted_at": null,
+        "class_type": "business",
+        "cloud_url": "https://cloud.example.com/document/610e7cc4-2350-45c8-a9d1-553357161319",
+        "account_holder": "Eve",
+        "account_number": "ACCT782908",
+        "account_type": "Checking",
+        "statement_period_start": "2024-11-17T20:00:45",
+        "statement_period_end": "2024-12-11T17:41:49",
+        "opening_balance": 1326.28,
+        "closing_balance": 4442.21,
+        "payment_method": "Bank Transfer",
+        "transactions": [
+            {
+                "date": "2025-05-02T00:00:00",
+                "description": "Paycheck Deposit",
+                "reference_number": null,
+                "debit": null,
+                "credit": 1870.81,
+                "balance": 3197.09
+            },
+            {
+                "date": "2025-05-03T00:00:00",
+                "description": "Grocery Store \u2013 FreshMart",
+                "reference_number": null,
+                "debit": 47.9,
+                "credit": null,
+                "balance": 3149.19
+            },
+            {
+                "date": "2025-05-04T00:00:00",
+                "description": "Restaurant \u2013 The Italian Place",
+                "reference_number": null,
+                "debit": 151.65,
+                "credit": null,
+                "balance": 2997.54
+            },
+            {
+                "date": "2025-05-05T00:00:00",
+                "description": "ATM Withdrawal",
+                "reference_number": null,
+                "debit": 143.41,
+                "credit": null,
+                "balance": 2854.13
+            },
+            {
+                "date": "2025-05-06T00:00:00",
+                "description": "Utility Bill \u2013 City Electricity",
+                "reference_number": null,
+                "debit": 79.27,
+                "credit": null,
+                "balance": 2774.86
+            },
+            {
+                "date": "2025-05-07T00:00:00",
+                "description": "Refund \u2013 Online Retailer",
+                "reference_number": null,
+                "debit": null,
+                "credit": 1301.52,
+                "balance": 4076.38
+            },
+            {
+                "date": "2025-05-08T00:00:00",
+                "description": "Transfer to Savings Account",
+                "reference_number": null,
+                "debit": 171.46,
+                "credit": null,
+                "balance": 3904.92
+            },
+            {
+                "date": "2025-05-09T00:00:00",
+                "description": "Interest Earned",
+                "reference_number": null,
+                "debit": null,
+                "credit": 709.92,
+                "balance": 4614.84
+            },
+            {
+                "date": "2025-05-10T00:00:00",
+                "description": "Mobile Payment \u2013 RideShare App",
+                "reference_number": null,
+                "debit": 172.63,
+                "credit": null,
+                "balance": 4442.21
+            }
+        ],
+        "currency": "JPY"
+    },
+    {
+        "id": "90618f54-17c7-4017-b32b-0fda6ad6705f",
+        "created_at": "2024-06-09T22:42:55",
+        "updated_at": "2024-08-18T18:20:31",
+        "deleted_at": null,
+        "class_type": "personal",
+        "cloud_url": "https://cloud.example.com/document/6d583cf8-ae2b-471d-bad0-3fe84e5be908",
+        "account_holder": "Bob",
+        "account_number": "ACCT161754",
+        "account_type": "Checking",
+        "statement_period_start": "2024-05-23T07:57:02",
+        "statement_period_end": "2024-09-24T14:21:19",
+        "opening_balance": 2943.68,
+        "closing_balance": 5397.33,
+        "payment_method": "Bank Transfer",
+        "transactions": [
+            {
+                "date": "2025-05-01T00:00:00",
+                "description": "Opening Balance",
+                "reference_number": null,
+                "debit": null,
+                "credit": null,
+                "balance": 2943.68
+            },
+            {
+                "date": "2025-05-02T00:00:00",
+                "description": "Paycheck Deposit",
+                "reference_number": null,
+                "debit": null,
+                "credit": 306.47,
+                "balance": 3250.15
+            },
+            {
+                "date": "2025-05-03T00:00:00",
+                "description": "Grocery Store \u2013 FreshMart",
+                "reference_number": null,
+                "debit": 62.76,
+                "credit": null,
+                "balance": 3187.39
+            }
+        ],
+        "currency": "IDR"
+    },
+    {
+        "id": "223952ab-4c55-497f-996f-8672d96b8575",
+        "created_at": "2025-02-16T23:17:39",
+        "updated_at": "2024-05-14T12:54:28",
+        "deleted_at": null,
+        "class_type": "personal",
+        "cloud_url": "https://cloud.example.com/document/34bd39c8-a305-4f4d-94b1-751293c7cf58",
+        "account_holder": "Alice",
+        "account_number": "ACCT350341",
+        "account_type": "Checking",
+        "statement_period_start": "2025-04-23T21:34:59",
+        "statement_period_end": "2025-04-30T05:50:45",
+        "opening_balance": 7011.34,
+        "closing_balance": 11507.64,
+        "payment_method": "Bank Transfer",
+        "transactions": [
+            {
+                "date": "2025-05-08T00:00:00",
+                "description": "Transfer to Savings Account",
+                "reference_number": null,
+                "debit": 80.88,
+                "credit": null,
+                "balance": 9966.3
+            },
+            {
+                "date": "2025-05-09T00:00:00",
+                "description": "Interest Earned",
+                "reference_number": null,
+                "debit": null,
+                "credit": 1658.44,
+                "balance": 11624.74
+            },
+            {
+                "date": "2025-05-10T00:00:00",
+                "description": "Mobile Payment \u2013 RideShare App",
+                "reference_number": null,
+                "debit": 117.1,
+                "credit": null,
+                "balance": 11507.64
+            }
+        ],
+        "currency": "EUR"
+    },
+    {
+        "id": "ff2fa429-3c3e-4ede-aca4-90ed271b9621",
+        "created_at": "2024-09-26T19:13:19",
+        "updated_at": "2025-04-30T15:44:33",
+        "deleted_at": null,
+        "class_type": "business",
+        "cloud_url": "https://cloud.example.com/document/598ecbcc-ec07-422e-9092-e6cdba709d55",
+        "account_holder": "Eve",
+        "account_number": "ACCT993713",
+        "account_type": "Savings",
+        "statement_period_start": "2024-09-22T16:02:52",
+        "statement_period_end": "2024-10-08T09:50:52",
+        "opening_balance": 7179.74,
+        "closing_balance": 11144.1,
+        "payment_method": "Debit Card",
+        "transactions": [
+            {
+                "date": "2025-05-01T00:00:00",
+                "description": "Opening Balance",
+                "reference_number": null,
+                "debit": null,
+                "credit": null,
+                "balance": 7179.74
+            },
+            {
+                "date": "2025-05-04T00:00:00",
+                "description": "Restaurant \u2013 The Italian Place",
+                "reference_number": null,
+                "debit": 47.09,
+                "credit": null,
+                "balance": 8492.63
+            },
+            {
+                "date": "2025-05-05T00:00:00",
+                "description": "ATM Withdrawal",
+                "reference_number": null,
+                "debit": 193.42,
+                "credit": null,
+                "balance": 8299.21
+            },
+            {
+                "date": "2025-05-06T00:00:00",
+                "description": "Utility Bill \u2013 City Electricity",
+                "reference_number": null,
+                "debit": 146.58,
+                "credit": null,
+                "balance": 8152.63
+            },
+            {
+                "date": "2025-05-07T00:00:00",
+                "description": "Refund \u2013 Online Retailer",
+                "reference_number": null,
+                "debit": null,
+                "credit": 2070.84,
+                "balance": 10223.47
+            },
+            {
+                "date": "2025-05-08T00:00:00",
+                "description": "Transfer to Savings Account",
+                "reference_number": null,
+                "debit": 26.33,
+                "credit": null,
+                "balance": 10197.14
+            },
+            {
+                "date": "2025-05-09T00:00:00",
+                "description": "Interest Earned",
+                "reference_number": null,
+                "debit": null,
+                "credit": 1081.64,
+                "balance": 11278.78
+            },
+            {
+                "date": "2025-05-10T00:00:00",
+                "description": "Mobile Payment \u2013 RideShare App",
+                "reference_number": null,
+                "debit": 134.68,
+                "credit": null,
+                "balance": 11144.1
+            }
+        ],
+        "currency": "EUR"
+    },
+    {
+        "id": "1731d70d-31e0-4a04-8197-bce87fe15214",
+        "created_at": "2025-02-14T07:33:28",
+        "updated_at": "2025-02-08T02:23:03",
+        "deleted_at": null,
+        "class_type": "joint",
+        "cloud_url": "https://cloud.example.com/document/50f48d61-db67-45f8-8a4d-58e15f67b905",
+        "account_holder": "Bob",
+        "account_number": "ACCT680811",
+        "account_type": "Savings",
+        "statement_period_start": "2024-04-15T11:03:39",
+        "statement_period_end": "2024-06-02T15:05:19",
+        "opening_balance": 3604.26,
+        "closing_balance": 6887.85,
+        "payment_method": "Credit Card",
+        "transactions": [
+            {
+                "date": "2025-05-01T00:00:00",
+                "description": "Opening Balance",
+                "reference_number": null,
+                "debit": null,
+                "credit": null,
+                "balance": 3604.26
+            },
+            {
+                "date": "2025-05-06T00:00:00",
+                "description": "Utility Bill \u2013 City Electricity",
+                "reference_number": null,
+                "debit": 89.76,
+                "credit": null,
+                "balance": 4917.29
+            },
+            {
+                "date": "2025-05-07T00:00:00",
+                "description": "Refund \u2013 Online Retailer",
+                "reference_number": null,
+                "debit": null,
+                "credit": 740.4,
+                "balance": 5657.69
+            },
+            {
+                "date": "2025-05-08T00:00:00",
+                "description": "Transfer to Savings Account",
+                "reference_number": null,
+                "debit": 98.11,
+                "credit": null,
+                "balance": 5559.58
+            },
+            {
+                "date": "2025-05-09T00:00:00",
+                "description": "Interest Earned",
+                "reference_number": null,
+                "debit": null,
+                "credit": 1430.43,
+                "balance": 6990.01
+            },
+            {
+                "date": "2025-05-10T00:00:00",
+                "description": "Mobile Payment \u2013 RideShare App",
+                "reference_number": null,
+                "debit": 102.16,
+                "credit": null,
+                "balance": 6887.85
+            }
+        ],
+        "currency": "USD"
+    },
+    {
+        "id": "4679fdaa-8895-4c24-b43e-c53970a46241",
+        "created_at": "2024-09-13T00:42:22",
+        "updated_at": "2024-02-14T03:37:40",
+        "deleted_at": null,
+        "class_type": "joint",
+        "cloud_url": "https://cloud.example.com/document/3c17bba7-a79b-447d-add8-7951cfde80d9",
+        "account_holder": "Dana",
+        "account_number": "ACCT998499",
+        "account_type": "Checking",
+        "statement_period_start": "2024-02-13T11:03:03",
+        "statement_period_end": "2025-02-26T21:18:27",
+        "opening_balance": 8412.34,
+        "closing_balance": 11271.16,
+        "payment_method": "Debit Card",
+        "transactions": [
+            {
+                "date": "2025-05-01T00:00:00",
+                "description": "Opening Balance",
+                "reference_number": null,
+                "debit": null,
+                "credit": null,
+                "balance": 8412.34
+            },
+            {
+                "date": "2025-05-02T00:00:00",
+                "description": "Paycheck Deposit",
+                "reference_number": null,
+                "debit": null,
+                "credit": 1352.26,
+                "balance": 9764.6
+            },
+            {
+                "date": "2025-05-03T00:00:00",
+                "description": "Grocery Store \u2013 FreshMart",
+                "reference_number": null,
+                "debit": 168.15,
+                "credit": null,
+                "balance": 9596.45
+            },
+            {
+                "date": "2025-05-04T00:00:00",
+                "description": "Restaurant \u2013 The Italian Place",
+                "reference_number": null,
+                "debit": 33.98,
+                "credit": null,
+                "balance": 9562.47
+            },
+            {
+                "date": "2025-05-08T00:00:00",
+                "description": "Transfer to Savings Account",
+                "reference_number": null,
+                "debit": 133.64,
+                "credit": null,
+                "balance": 11100.08
+            },
+            {
+                "date": "2025-05-09T00:00:00",
+                "description": "Interest Earned",
+                "reference_number": null,
+                "debit": null,
+                "credit": 270.18,
+                "balance": 11370.26
+            },
+            {
+                "date": "2025-05-10T00:00:00",
+                "description": "Mobile Payment \u2013 RideShare App",
+                "reference_number": null,
+                "debit": 99.1,
+                "credit": null,
+                "balance": 11271.16
+            }
+        ],
+        "currency": "USD"
+    },
+    {
+        "id": "0c8fd5ac-0765-4ead-b179-200635a5c65b",
+        "created_at": "2024-07-13T06:23:15",
+        "updated_at": "2024-07-25T01:28:42",
+        "deleted_at": null,
+        "class_type": "business",
+        "cloud_url": "https://cloud.example.com/document/d19db7f3-8c2d-4ace-b912-1b883946dbae",
+        "account_holder": "Eve",
+        "account_number": "ACCT994981",
+        "account_type": "Savings",
+        "statement_period_start": "2024-05-10T11:17:50",
+        "statement_period_end": "2024-12-31T15:08:31",
+        "opening_balance": 3844.9,
+        "closing_balance": 7528.13,
+        "payment_method": "Credit Card",
+        "transactions": [
+            {
+                "date": "2025-05-01T00:00:00",
+                "description": "Opening Balance",
+                "reference_number": null,
+                "debit": null,
+                "credit": null,
+                "balance": 3844.9
+            },
+            {
+                "date": "2025-05-02T00:00:00",
+                "description": "Paycheck Deposit",
+                "reference_number": null,
+                "debit": null,
+                "credit": 1162.1,
+                "balance": 5007.0
+            },
+            {
+                "date": "2025-05-03T00:00:00",
+                "description": "Grocery Store \u2013 FreshMart",
+                "reference_number": null,
+                "debit": 41.88,
+                "credit": null,
+                "balance": 4965.12
+            },
+            {
+                "date": "2025-05-04T00:00:00",
+                "description": "Restaurant \u2013 The Italian Place",
+                "reference_number": null,
+                "debit": 120.49,
+                "credit": null,
+                "balance": 4844.63
+            },
+            {
+                "date": "2025-05-05T00:00:00",
+                "description": "ATM Withdrawal",
+                "reference_number": null,
+                "debit": 161.91,
+                "credit": null,
+                "balance": 4682.72
+            },
+            {
+                "date": "2025-05-06T00:00:00",
+                "description": "Utility Bill \u2013 City Electricity",
+                "reference_number": null,
+                "debit": 53.77,
+                "credit": null,
+                "balance": 4628.95
+            },
+            {
+                "date": "2025-05-07T00:00:00",
+                "description": "Refund \u2013 Online Retailer",
+                "reference_number": null,
+                "debit": null,
+                "credit": 1124.76,
+                "balance": 5753.71
+            },
+            {
+                "date": "2025-05-08T00:00:00",
+                "description": "Transfer to Savings Account",
+                "reference_number": null,
+                "debit": 23.62,
+                "credit": null,
+                "balance": 5730.09
+            },
+            {
+                "date": "2025-05-09T00:00:00",
+                "description": "Interest Earned",
+                "reference_number": null,
+                "debit": null,
+                "credit": 1970.67,
+                "balance": 7700.76
+            },
+            {
+                "date": "2025-05-10T00:00:00",
+                "description": "Mobile Payment \u2013 RideShare App",
+                "reference_number": null,
+                "debit": 172.63,
+                "credit": null,
+                "balance": 7528.13
+            }
+        ],
+        "currency": "JPY"
+    }
+]
