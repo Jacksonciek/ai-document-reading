@@ -76,13 +76,15 @@ entry is one chip on the Upload page:
   "steps": ["Uploading...", "Reading text...", "..."],      // shown one by one while it "processes"
   "explanation": "Why the AI classified it this way (typed out in the result).",
   "source": { "file": "/samples/sales2.png", "title": "sales2.png", "page": 1 },
-  "result": [ { "class_type": "SalesInvoice", "client_name": "...", "items": [ ... ] } ]
+  "result": [ { "class_type": "SalesInvoice", "client_name": { "client_id": null, "name": "..." }, "items": [ ... ] } ]
 }
 ```
 
 1. Put the document in `ai-invoice/public/samples/`.
 2. Add an object like the one above. In `result`, use the same field names as
-   the original model (`SalesInvoice`, `PurchaseInvoice` or `BankStatement`, or
+   the original model (`SalesInvoice`, `PurchaseInvoice` or `BankStatement`;
+   the client is `client_name: {client_id, name}` and the vendor is
+   `firm_name: {vendor_id, name}`; or
    transaction rows with `class_type`, `ref_number`, `payment`, `trans_desc`
    for `kind: "transactions"`). Copy the values from the document. Don't invent
    them.

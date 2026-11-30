@@ -173,7 +173,7 @@ function Field({ label, value }) {
 }
 
 function InvoiceResult({ doc }) {
-  const party = doc.class_type === "SalesInvoice" ? ["Client", doc.client_name] : ["Vendor", doc.firm_name];
+  const party = doc.class_type === "SalesInvoice" ? ["Client", doc.client_name?.name] : ["Vendor", doc.firm_name?.name];
   return (
     <>
       <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 mb-4">

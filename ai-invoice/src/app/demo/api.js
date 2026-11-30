@@ -3,7 +3,7 @@
 // Pages used to call `fetch(`${NEXT_PUBLIC_API_HOST}/api/...`)`. They now call
 // `demoFetch("/api/...")`, which answers from the local demo store with the same
 // JSON shapes the backend returned. Nothing here touches the network.
-import { loadState, updateState, newId, nowIso } from "./store";
+import { loadState, updateState, nowIso, toUtc } from "./store";
 
 export const DEMO_API_BASE = ""; // kept so URLs read like the original `${apiHost}/api/...`
 
@@ -139,6 +139,12 @@ function updateLog(cls, id, body) {
     const doc = state.logs[cls].find((d) => d.id === id);
     if (!doc) return fail("Document not found", 404);
     const { id: _ignored, company_id: _company, ...changes } = body;
+    for (const key of ["invoice_date", "due_date", "statement_period_start", "statement_period_end"]) {
+      if (key in changes) changes[key] = toUtc(changes[key]);
+    }
+    if (Array.isArray(changes.transactions)) {
+      changes.transactions = changes.transactions.map((t) => ({ ...t, date: toUtc(t.date) }));
+    }
     Object.assign(doc, changes, { updated_at: nowIso() });
     return respond(clone(doc));
   });
@@ -237,7 +243,7 @@ async function exportExcel(state, kind, params) {
           invoice_number: doc.invoice_number,
           invoice_date: String(doc.invoice_date || "").slice(0, 10),
           due_date: String(doc.due_date || "").slice(0, 10),
-          [cls === "SalesInvoice" ? "client_name" : "vendor_name"]: cls === "SalesInvoice" ? doc.client_name : doc.firm_name,
+          [cls === "SalesInvoice" ? "client_name" : "vendor_name"]: (cls === "SalesInvoice" ? doc.client_name : doc.firm_name)?.name ?? null,
           item_name: item.item_name,
           item_qty: item.item_qty,
           unit_item_price: Number(item.unit_item_price),

@@ -7,7 +7,12 @@
       "label": "Sales invoice (image)",
       "prompt": "Read this invoice as Tokyo Consulting Group",
       "company": "Tokyo Consulting Group",
-      "file": { "name": "sales2.png", "path": "/samples/sales2.png", "type": "image/png", "size": "38 KB" },
+      "file": {
+        "name": "sales2.png",
+        "path": "/samples/sales2.png",
+        "type": "image/png",
+        "size": "38 KB"
+      },
       "steps": [
         "Uploading sales2.png...",
         "Reading printed and handwritten text from the image...",
@@ -15,19 +20,45 @@
         "Extracting fields with the SalesInvoice tool..."
       ],
       "explanation": "Tokyo Consulting Group appears in the \"From\" block, so it is the issuer: SalesInvoice.",
-      "source": { "file": "/samples/sales2.png", "title": "sales2.png", "page": 1 },
+      "source": {
+        "file": "/samples/sales2.png",
+        "title": "sales2.png",
+        "page": 1
+      },
       "result": [
         {
           "class_type": "SalesInvoice",
-          "client_name": "Horizon Marketing Ltd. and NovaTech Hardware Solutions",
+          "client_name": {
+            "client_id": null,
+            "name": "Horizon Marketing Ltd. and NovaTech Hardware Solutions"
+          },
           "invoice_number": "TCG-S-2025-002",
           "invoice_date": "2025-05-21",
           "due_date": "2025-06-04",
           "items": [
-            { "item_no": null, "item_name": "Digital Transformation Consulting", "item_desc": "Digital Transformation Consulting", "item_qty": 1, "item_unit": null, "unit_item_price": "5000.00" },
-            { "item_no": null, "item_name": "On-Site Training (3 Days)", "item_desc": "On-Site Training (3 Days)", "item_qty": 1, "item_unit": null, "unit_item_price": "2500.00" }
+            {
+              "item_no": null,
+              "item_name": "Digital Transformation Consulting",
+              "item_desc": "Digital Transformation Consulting",
+              "item_qty": 1,
+              "item_unit": null,
+              "unit_item_price": "5000.00"
+            },
+            {
+              "item_no": null,
+              "item_name": "On-Site Training (3 Days)",
+              "item_desc": "On-Site Training (3 Days)",
+              "item_qty": 1,
+              "item_unit": null,
+              "unit_item_price": "2500.00"
+            }
           ],
-          "tax": [{ "tax_type": "Tax (10%)", "tax_amount": "750.00" }],
+          "tax": [
+            {
+              "tax_type": "Tax (10%)",
+              "tax_amount": "750.00"
+            }
+          ],
           "other_costs": [],
           "is_vat": true,
           "total_invoice": "8250.00",
@@ -43,7 +74,12 @@
       "label": "Purchase invoice (image)",
       "prompt": "Read this invoice as Tokyo Consulting Group",
       "company": "Tokyo Consulting Group",
-      "file": { "name": "purchase2.png", "path": "/samples/purchase2.png", "type": "image/png", "size": "39 KB" },
+      "file": {
+        "name": "purchase2.png",
+        "path": "/samples/purchase2.png",
+        "type": "image/png",
+        "size": "39 KB"
+      },
       "steps": [
         "Uploading purchase2.png...",
         "Reading printed and handwritten text from the image...",
@@ -51,20 +87,53 @@
         "Extracting fields with the PurchaseInvoice tool..."
       ],
       "explanation": "Tokyo Consulting Group appears in the \"To\" block, so it receives and pays the invoice: PurchaseInvoice.",
-      "source": { "file": "/samples/purchase2.png", "title": "purchase2.png", "page": 1 },
+      "source": {
+        "file": "/samples/purchase2.png",
+        "title": "purchase2.png",
+        "page": 1
+      },
       "result": [
         {
           "class_type": "PurchaseInvoice",
-          "firm_name": "CreativeTech Supplies Ltd.",
+          "firm_name": {
+            "vendor_id": null,
+            "name": "CreativeTech Supplies Ltd."
+          },
           "invoice_number": "CTS-PI-2025-011",
           "invoice_date": "2025-05-21",
           "due_date": "2025-06-05",
           "items": [
-            { "item_no": null, "item_name": "Graphic Tablets (Model CT-Slim)", "item_desc": "Graphic Tablets (Model CT-Slim)", "item_qty": 3, "item_unit": null, "unit_item_price": "420.00" },
-            { "item_no": null, "item_name": "Ergonomic Office Chairs", "item_desc": "Ergonomic Office Chairs", "item_qty": 5, "item_unit": null, "unit_item_price": "185.00" },
-            { "item_no": null, "item_name": "External SSDs (1TB)", "item_desc": "External SSDs (1TB)", "item_qty": 4, "item_unit": null, "unit_item_price": "120.00" }
+            {
+              "item_no": null,
+              "item_name": "Graphic Tablets (Model CT-Slim)",
+              "item_desc": "Graphic Tablets (Model CT-Slim)",
+              "item_qty": 3,
+              "item_unit": null,
+              "unit_item_price": "420.00"
+            },
+            {
+              "item_no": null,
+              "item_name": "Ergonomic Office Chairs",
+              "item_desc": "Ergonomic Office Chairs",
+              "item_qty": 5,
+              "item_unit": null,
+              "unit_item_price": "185.00"
+            },
+            {
+              "item_no": null,
+              "item_name": "External SSDs (1TB)",
+              "item_desc": "External SSDs (1TB)",
+              "item_qty": 4,
+              "item_unit": null,
+              "unit_item_price": "120.00"
+            }
           ],
-          "tax": [{ "tax_type": "Tax (7%)", "tax_amount": "186.55" }],
+          "tax": [
+            {
+              "tax_type": "Tax (7%)",
+              "tax_amount": "186.55"
+            }
+          ],
           "other_costs": [],
           "is_vat": true,
           "total_invoice": "2851.55",
@@ -80,7 +149,12 @@
       "label": "Bank mutation reconciliation (Excel)",
       "prompt": "Classify each bank mutation for Tokyo Consulting Group",
       "company": "Tokyo Consulting Group",
-      "file": { "name": "mixed_invoice_transactions_updated.xlsx", "path": "/samples/mixed_invoice_transactions_updated.xlsx", "type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet", "size": "7 KB" },
+      "file": {
+        "name": "mixed_invoice_transactions_updated.xlsx",
+        "path": "/samples/mixed_invoice_transactions_updated.xlsx",
+        "type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "size": "7 KB"
+      },
       "steps": [
         "Uploading mixed_invoice_transactions_updated.xlsx...",
         "Reading 7 rows (description, credit, debit)...",
@@ -88,27 +162,135 @@
         "Saving transactions..."
       ],
       "explanation": "Every row carries an invoice reference number, so none of them is an OtherDeposit/OtherPayment. Outgoing rows reference CTS-PI-2025-011 (purchase invoice), incoming rows reference TCG-S-2025-002 (sales invoice). The dates in this file are invalid (1970-01-01), so they are left empty.",
-      "source": { "file": "/samples/mixed_invoice_transactions_updated.xlsx", "title": "mixed_invoice_transactions_updated.xlsx", "page": 1, "sheet": "Sheet1" },
+      "source": {
+        "file": "/samples/mixed_invoice_transactions_updated.xlsx",
+        "title": "mixed_invoice_transactions_updated.xlsx",
+        "page": 1,
+        "sheet": "Sheet1"
+      },
       "sheet": {
-        "columns": ["trans_date", "description", "credit_amt", "debit_amt"],
+        "columns": [
+          "trans_date",
+          "description",
+          "credit_amt",
+          "debit_amt"
+        ],
         "rows": [
-          ["1970-01-01", "Outgoing payment of $1,260.00 for 'Graphic Tablets (Model CT-Slim)', ref: CTS-PI-2025-011.", 1260, null],
-          ["1970-01-01", "Outgoing payment of $925.00 for 'Ergonomic Office Chairs', ref: CTS-PI-2025-011.", 925, null],
-          ["1970-01-01", "Outgoing payment of $480.00 for 'External SSDs (1TB)', ref: CTS-PI-2025-011.", 480, null],
-          ["1970-01-01", "Outgoing payment of $186.55 for 7% tax on purchase invoice CTS-PI-2025-011.", 186.55, null],
-          ["1970-01-01", "Incoming payment of $5,000.00 for 'Digital Transformation Consulting', ref: TCG-S-2025-002.", null, 5000],
-          ["1970-01-01", "Incoming payment of $2,500.00 for 'On-Site Training (3 Days)', ref: TCG-S-2025-002.", null, 2500],
-          ["1970-01-01", "Incoming payment of $750.00 for 10% tax on sales invoice TCG-S-2025-002.", null, 750]
+          [
+            "1970-01-01",
+            "Outgoing payment of $1,260.00 for 'Graphic Tablets (Model CT-Slim)', ref: CTS-PI-2025-011.",
+            1260,
+            null
+          ],
+          [
+            "1970-01-01",
+            "Outgoing payment of $925.00 for 'Ergonomic Office Chairs', ref: CTS-PI-2025-011.",
+            925,
+            null
+          ],
+          [
+            "1970-01-01",
+            "Outgoing payment of $480.00 for 'External SSDs (1TB)', ref: CTS-PI-2025-011.",
+            480,
+            null
+          ],
+          [
+            "1970-01-01",
+            "Outgoing payment of $186.55 for 7% tax on purchase invoice CTS-PI-2025-011.",
+            186.55,
+            null
+          ],
+          [
+            "1970-01-01",
+            "Incoming payment of $5,000.00 for 'Digital Transformation Consulting', ref: TCG-S-2025-002.",
+            null,
+            5000
+          ],
+          [
+            "1970-01-01",
+            "Incoming payment of $2,500.00 for 'On-Site Training (3 Days)', ref: TCG-S-2025-002.",
+            null,
+            2500
+          ],
+          [
+            "1970-01-01",
+            "Incoming payment of $750.00 for 10% tax on sales invoice TCG-S-2025-002.",
+            null,
+            750
+          ]
         ]
       },
       "result": [
-        { "class_type": "PurchaseInvoice", "row": 2, "firm_name": null, "ref_number": "CTS-PI-2025-011", "currency": "USD", "payment": 1260, "trans_date": null, "trans_desc": "Outgoing payment of $1,260.00 for 'Graphic Tablets (Model CT-Slim)', ref: CTS-PI-2025-011." },
-        { "class_type": "PurchaseInvoice", "row": 3, "firm_name": null, "ref_number": "CTS-PI-2025-011", "currency": "USD", "payment": 925, "trans_date": null, "trans_desc": "Outgoing payment of $925.00 for 'Ergonomic Office Chairs', ref: CTS-PI-2025-011." },
-        { "class_type": "PurchaseInvoice", "row": 4, "firm_name": null, "ref_number": "CTS-PI-2025-011", "currency": "USD", "payment": 480, "trans_date": null, "trans_desc": "Outgoing payment of $480.00 for 'External SSDs (1TB)', ref: CTS-PI-2025-011." },
-        { "class_type": "PurchaseInvoice", "row": 5, "firm_name": null, "ref_number": "CTS-PI-2025-011", "currency": "USD", "payment": 186.55, "trans_date": null, "trans_desc": "Outgoing payment of $186.55 for 7% tax on purchase invoice CTS-PI-2025-011." },
-        { "class_type": "SalesInvoice", "row": 6, "firm_name": null, "ref_number": "TCG-S-2025-002", "currency": "USD", "payment": 5000, "trans_date": null, "trans_desc": "Incoming payment of $5,000.00 for 'Digital Transformation Consulting', ref: TCG-S-2025-002." },
-        { "class_type": "SalesInvoice", "row": 7, "firm_name": null, "ref_number": "TCG-S-2025-002", "currency": "USD", "payment": 2500, "trans_date": null, "trans_desc": "Incoming payment of $2,500.00 for 'On-Site Training (3 Days)', ref: TCG-S-2025-002." },
-        { "class_type": "SalesInvoice", "row": 8, "firm_name": null, "ref_number": "TCG-S-2025-002", "currency": "USD", "payment": 750, "trans_date": null, "trans_desc": "Incoming payment of $750.00 for 10% tax on sales invoice TCG-S-2025-002." }
+        {
+          "class_type": "PurchaseInvoice",
+          "row": 2,
+          "firm_name": null,
+          "ref_number": "CTS-PI-2025-011",
+          "currency": "USD",
+          "payment": 1260,
+          "trans_date": null,
+          "trans_desc": "Outgoing payment of $1,260.00 for 'Graphic Tablets (Model CT-Slim)', ref: CTS-PI-2025-011."
+        },
+        {
+          "class_type": "PurchaseInvoice",
+          "row": 3,
+          "firm_name": null,
+          "ref_number": "CTS-PI-2025-011",
+          "currency": "USD",
+          "payment": 925,
+          "trans_date": null,
+          "trans_desc": "Outgoing payment of $925.00 for 'Ergonomic Office Chairs', ref: CTS-PI-2025-011."
+        },
+        {
+          "class_type": "PurchaseInvoice",
+          "row": 4,
+          "firm_name": null,
+          "ref_number": "CTS-PI-2025-011",
+          "currency": "USD",
+          "payment": 480,
+          "trans_date": null,
+          "trans_desc": "Outgoing payment of $480.00 for 'External SSDs (1TB)', ref: CTS-PI-2025-011."
+        },
+        {
+          "class_type": "PurchaseInvoice",
+          "row": 5,
+          "firm_name": null,
+          "ref_number": "CTS-PI-2025-011",
+          "currency": "USD",
+          "payment": 186.55,
+          "trans_date": null,
+          "trans_desc": "Outgoing payment of $186.55 for 7% tax on purchase invoice CTS-PI-2025-011."
+        },
+        {
+          "class_type": "SalesInvoice",
+          "row": 6,
+          "firm_name": null,
+          "ref_number": "TCG-S-2025-002",
+          "currency": "USD",
+          "payment": 5000,
+          "trans_date": null,
+          "trans_desc": "Incoming payment of $5,000.00 for 'Digital Transformation Consulting', ref: TCG-S-2025-002."
+        },
+        {
+          "class_type": "SalesInvoice",
+          "row": 7,
+          "firm_name": null,
+          "ref_number": "TCG-S-2025-002",
+          "currency": "USD",
+          "payment": 2500,
+          "trans_date": null,
+          "trans_desc": "Incoming payment of $2,500.00 for 'On-Site Training (3 Days)', ref: TCG-S-2025-002."
+        },
+        {
+          "class_type": "SalesInvoice",
+          "row": 8,
+          "firm_name": null,
+          "ref_number": "TCG-S-2025-002",
+          "currency": "USD",
+          "payment": 750,
+          "trans_date": null,
+          "trans_desc": "Incoming payment of $750.00 for 10% tax on sales invoice TCG-S-2025-002."
+        }
       ]
     },
     {
@@ -117,7 +299,12 @@
       "label": "Bank statement (PDF)",
       "prompt": "Extract this account statement for Tokyo Consulting Group",
       "company": "Tokyo Consulting Group",
-      "file": { "name": "sample_bank_statement.pdf", "path": "/samples/sample_bank_statement.pdf", "type": "application/pdf", "size": "2 KB" },
+      "file": {
+        "name": "sample_bank_statement.pdf",
+        "path": "/samples/sample_bank_statement.pdf",
+        "type": "application/pdf",
+        "size": "2 KB"
+      },
       "steps": [
         "Uploading sample_bank_statement.pdf...",
         "Finding which PDF pages contain financial documents...",
@@ -125,7 +312,11 @@
         "Extracting fields with the BankStatement tool..."
       ],
       "explanation": "The document lists an account holder, a statement period and running balances: BankStatement.",
-      "source": { "file": "/samples/sample_bank_statement.pdf", "title": "sample_bank_statement.pdf", "page": 1 },
+      "source": {
+        "file": "/samples/sample_bank_statement.pdf",
+        "title": "sample_bank_statement.pdf",
+        "page": 1
+      },
       "result": [
         {
           "class_type": "BankStatement",
@@ -138,16 +329,86 @@
           "closing_balance": -433.18,
           "currency": "USD",
           "transactions": [
-            { "date": "2025-05-02", "description": "Online Purchase", "reference_number": null, "debit": 255.08, "credit": null, "balance": 4744.92 },
-            { "date": "2025-05-05", "description": "Online Purchase", "reference_number": null, "debit": 778.11, "credit": null, "balance": 3966.81 },
-            { "date": "2025-05-08", "description": "POS Purchase", "reference_number": null, "debit": 345.62, "credit": null, "balance": 3621.19 },
-            { "date": "2025-05-09", "description": "POS Purchase", "reference_number": null, "debit": 708.41, "credit": null, "balance": 2912.78 },
-            { "date": "2025-05-12", "description": "Online Purchase", "reference_number": null, "debit": 725.57, "credit": null, "balance": 2187.21 },
-            { "date": "2025-05-13", "description": "POS Purchase", "reference_number": null, "debit": 582.43, "credit": null, "balance": 1604.78 },
-            { "date": "2025-05-15", "description": "ATM Withdrawal", "reference_number": null, "debit": 624.94, "credit": null, "balance": 979.84 },
-            { "date": "2025-05-16", "description": "Online Purchase", "reference_number": null, "debit": 311.84, "credit": null, "balance": 668.0 },
-            { "date": "2025-05-19", "description": "Bank Fee", "reference_number": null, "debit": 515.93, "credit": null, "balance": 152.07 },
-            { "date": "2025-05-21", "description": "Online Purchase", "reference_number": null, "debit": 585.25, "credit": null, "balance": -433.18 }
+            {
+              "date": "2025-05-02",
+              "description": "Online Purchase",
+              "reference_number": null,
+              "debit": 255.08,
+              "credit": null,
+              "balance": 4744.92
+            },
+            {
+              "date": "2025-05-05",
+              "description": "Online Purchase",
+              "reference_number": null,
+              "debit": 778.11,
+              "credit": null,
+              "balance": 3966.81
+            },
+            {
+              "date": "2025-05-08",
+              "description": "POS Purchase",
+              "reference_number": null,
+              "debit": 345.62,
+              "credit": null,
+              "balance": 3621.19
+            },
+            {
+              "date": "2025-05-09",
+              "description": "POS Purchase",
+              "reference_number": null,
+              "debit": 708.41,
+              "credit": null,
+              "balance": 2912.78
+            },
+            {
+              "date": "2025-05-12",
+              "description": "Online Purchase",
+              "reference_number": null,
+              "debit": 725.57,
+              "credit": null,
+              "balance": 2187.21
+            },
+            {
+              "date": "2025-05-13",
+              "description": "POS Purchase",
+              "reference_number": null,
+              "debit": 582.43,
+              "credit": null,
+              "balance": 1604.78
+            },
+            {
+              "date": "2025-05-15",
+              "description": "ATM Withdrawal",
+              "reference_number": null,
+              "debit": 624.94,
+              "credit": null,
+              "balance": 979.84
+            },
+            {
+              "date": "2025-05-16",
+              "description": "Online Purchase",
+              "reference_number": null,
+              "debit": 311.84,
+              "credit": null,
+              "balance": 668.0
+            },
+            {
+              "date": "2025-05-19",
+              "description": "Bank Fee",
+              "reference_number": null,
+              "debit": 515.93,
+              "credit": null,
+              "balance": 152.07
+            },
+            {
+              "date": "2025-05-21",
+              "description": "Online Purchase",
+              "reference_number": null,
+              "debit": 585.25,
+              "credit": null,
+              "balance": -433.18
+            }
           ]
         }
       ]
@@ -158,7 +419,12 @@
       "label": "Indonesian invoice with PPN (PDF)",
       "prompt": "Read this invoice as PT Inovasi Teknologi AI",
       "company": "PT Inovasi Teknologi AI",
-      "file": { "name": "Sample_dummy_invoice_IT.pdf", "path": "/samples/Sample_dummy_invoice_IT.pdf", "type": "application/pdf", "size": "2 KB" },
+      "file": {
+        "name": "Sample_dummy_invoice_IT.pdf",
+        "path": "/samples/Sample_dummy_invoice_IT.pdf",
+        "type": "application/pdf",
+        "size": "2 KB"
+      },
       "steps": [
         "Uploading Sample_dummy_invoice_IT.pdf...",
         "Finding which PDF pages contain invoices...",
@@ -166,19 +432,45 @@
         "Extracting fields with the SalesInvoice tool..."
       ],
       "explanation": "PT Inovasi Teknologi AI appears under \"Dari\" (from) and owns the payment account, so it is the issuer: SalesInvoice. PPN 11% is recorded as VAT.",
-      "source": { "file": "/samples/Sample_dummy_invoice_IT.pdf", "title": "Sample_dummy_invoice_IT.pdf", "page": 1 },
+      "source": {
+        "file": "/samples/Sample_dummy_invoice_IT.pdf",
+        "title": "Sample_dummy_invoice_IT.pdf",
+        "page": 1
+      },
       "result": [
         {
           "class_type": "SalesInvoice",
-          "client_name": "PT PLN Icon Plus",
+          "client_name": {
+            "client_id": null,
+            "name": "PT PLN Icon Plus"
+          },
           "invoice_number": "INV-2025-0420",
           "invoice_date": "2025-05-08",
           "due_date": "2025-05-22",
           "items": [
-            { "item_no": null, "item_name": "Layanan AI Smart Chatbot Bulanan - Mei 2025", "item_desc": "Layanan AI Smart Chatbot Bulanan - Mei 2025", "item_qty": 1, "item_unit": "Unit", "unit_item_price": "15000000" },
-            { "item_no": null, "item_name": "Integrasi Sistem API dan Setup awal", "item_desc": "Integrasi Sistem API dan Setup awal", "item_qty": 1, "item_unit": "Kali", "unit_item_price": "5000000" }
+            {
+              "item_no": null,
+              "item_name": "Layanan AI Smart Chatbot Bulanan - Mei 2025",
+              "item_desc": "Layanan AI Smart Chatbot Bulanan - Mei 2025",
+              "item_qty": 1,
+              "item_unit": "Unit",
+              "unit_item_price": "15000000"
+            },
+            {
+              "item_no": null,
+              "item_name": "Integrasi Sistem API dan Setup awal",
+              "item_desc": "Integrasi Sistem API dan Setup awal",
+              "item_qty": 1,
+              "item_unit": "Kali",
+              "unit_item_price": "5000000"
+            }
           ],
-          "tax": [{ "tax_type": "PPN 11%", "tax_amount": "2200000" }],
+          "tax": [
+            {
+              "tax_type": "PPN 11%",
+              "tax_amount": "2200000"
+            }
+          ],
           "other_costs": [],
           "is_vat": true,
           "total_invoice": "22200000",
@@ -194,7 +486,12 @@
       "label": "Same invoice, other company's view",
       "prompt": "Read the TCG-S-2025-002 invoice as Horizon Marketing Ltd.",
       "company": "Horizon Marketing Ltd.",
-      "file": { "name": "sales2.png", "path": "/samples/sales2.png", "type": "image/png", "size": "38 KB" },
+      "file": {
+        "name": "sales2.png",
+        "path": "/samples/sales2.png",
+        "type": "image/png",
+        "size": "38 KB"
+      },
       "steps": [
         "Uploading sales2.png...",
         "Reading printed and handwritten text from the image...",
@@ -202,19 +499,45 @@
         "Extracting fields with the PurchaseInvoice tool..."
       ],
       "explanation": "The same document as the Tokyo Consulting Group sales invoice, but Horizon Marketing Ltd. is in the \"To\" block, so from its point of view this is a PurchaseInvoice. The type comes from the company's role, not from the document title.",
-      "source": { "file": "/samples/sales2.png", "title": "sales2.png", "page": 1 },
+      "source": {
+        "file": "/samples/sales2.png",
+        "title": "sales2.png",
+        "page": 1
+      },
       "result": [
         {
           "class_type": "PurchaseInvoice",
-          "firm_name": "Tokyo Consulting Group",
+          "firm_name": {
+            "vendor_id": null,
+            "name": "Tokyo Consulting Group"
+          },
           "invoice_number": "TCG-S-2025-002",
           "invoice_date": "2025-05-21",
           "due_date": "2025-06-04",
           "items": [
-            { "item_no": null, "item_name": "Digital Transformation Consulting", "item_desc": "Digital Transformation Consulting", "item_qty": 1, "item_unit": null, "unit_item_price": "5000.00" },
-            { "item_no": null, "item_name": "On-Site Training (3 Days)", "item_desc": "On-Site Training (3 Days)", "item_qty": 1, "item_unit": null, "unit_item_price": "2500.00" }
+            {
+              "item_no": null,
+              "item_name": "Digital Transformation Consulting",
+              "item_desc": "Digital Transformation Consulting",
+              "item_qty": 1,
+              "item_unit": null,
+              "unit_item_price": "5000.00"
+            },
+            {
+              "item_no": null,
+              "item_name": "On-Site Training (3 Days)",
+              "item_desc": "On-Site Training (3 Days)",
+              "item_qty": 1,
+              "item_unit": null,
+              "unit_item_price": "2500.00"
+            }
           ],
-          "tax": [{ "tax_type": "Tax (10%)", "tax_amount": "750.00" }],
+          "tax": [
+            {
+              "tax_type": "Tax (10%)",
+              "tax_amount": "750.00"
+            }
+          ],
           "other_costs": [],
           "is_vat": true,
           "total_invoice": "8250.00",

@@ -422,7 +422,24 @@ export default function UploadInvoice() {
         try {
             const { documents } = runScenario(scenario.id);
             markScenarioUsed(scenario.id);
-            setProcessedDocuments(documents.map((d) => ({ ...d, invoice_number: d.invoice_number || d.ref_number })));
+            if (scenario.kind === "transactions") {
+                // One card per invoice reference instead of one per spreadsheet row.
+                const groups = {};
+                documents.forEach((d) => {
+                    const key = `${d.class_type}|${d.ref_number}`;
+                    groups[key] = groups[key] || { ...d, rows: 0 };
+                    groups[key].rows += 1;
+                });
+                setProcessedDocuments(Object.values(groups).map((g) => ({
+                    ...g,
+                    invoice_number: `${g.ref_number} · ${g.rows} ${g.rows === 1 ? "row" : "rows"}`
+                })));
+            } else {
+                setProcessedDocuments(documents.map((d) => ({
+                    ...d,
+                    invoice_number: d.invoice_number || d.account_number || d.account_holder
+                })));
+            }
             setUploadProgress(100);
             setTimeout(() => setUploadStatus("success"), 300);
         } catch (error) {

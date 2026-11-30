@@ -2,7 +2,7 @@
 // original backend would have stored the GPT output (logs or transactions, plus an
 // upload task), so the rest of the app (logs, dashboard, export) picks it up.
 import data from "@/data/demo-scenarios.json";
-import { updateState, newId, nowIso, loadState } from "./store";
+import { updateState, newId, nowIso, loadState, toUtc } from "./store";
 
 export const scenarios = data.scenarios;
 
@@ -35,7 +35,7 @@ export function ensureScenarioCompany(scenario) {
   });
 }
 
-const withTime = (value) => (value && value.length === 10 ? `${value}T00:00:00` : value);
+const withTime = toUtc;
 
 export function runScenario(id) {
   const scenario = getScenario(id);

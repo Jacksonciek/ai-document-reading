@@ -2,7 +2,8 @@
 // State lives in localStorage so edits survive a reload; "Reset demo" restores the seed.
 import seed from "@/data/demo-seed.json";
 
-const STORAGE_KEY = "ai-document-reading-demo-v1";
+// Bump the version when demo-seed.json changes shape, so old browser copies are replaced.
+const STORAGE_KEY = "ai-document-reading-demo-v3";
 export const DEMO_CHANGED_EVENT = "demo-data-changed";
 
 let memoryState = null; // fallback when localStorage is unavailable (private mode, blocked storage)
@@ -63,6 +64,17 @@ export function newId(prefix = "demo") {
 }
 
 export function nowIso() {
-  // Same shape as the backend timestamps: no timezone suffix.
-  return new Date().toISOString().slice(0, 19);
+  return new Date().toISOString().slice(0, 19) + "Z";
+}
+
+/**
+ * The Flask backend sent datetimes in UTC, and the pages format them with
+ * toISOString(). Store every date as UTC ("...T00:00:00Z") so a visitor's
+ * timezone can't shift a date by one day.
+ */
+export function toUtc(value) {
+  if (typeof value !== "string") return value;
+  if (/^\d{4}-\d{2}-\d{2}$/.test(value)) return `${value}T00:00:00Z`;
+  if (/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2}(\.\d+)?)?$/.test(value)) return `${value}Z`;
+  return value;
 }
