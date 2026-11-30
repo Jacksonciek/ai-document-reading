@@ -1,4 +1,5 @@
 "use client";
+import { demoFetch, DEMO_API_BASE } from "@/demo/api";
 import React, { useState, useEffect } from "react";
 import { X, Trash, Plus, RefreshCw, CheckCircle } from "lucide-react";
 
@@ -171,8 +172,8 @@ const BankStatementUpdate = ({
       status: "pending",
     };
     try {
-      const API_HOST = process.env.NEXT_PUBLIC_API_HOST;
-      const response = await fetch(
+      const API_HOST = DEMO_API_BASE;
+      const response = await demoFetch(
         `${API_HOST}/api/BankStatement/log/${statement.id}/update`,
         {
           method: "PUT",

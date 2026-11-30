@@ -1,5 +1,5 @@
 "use client";
-import UploadDocuments from "@/pages/upload-documents/page";
+import UploadDocuments from "@/upload-documents/page";
 
 export default function Home() {
   return <UploadDocuments />;

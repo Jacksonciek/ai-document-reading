@@ -1,4 +1,5 @@
 "use client";
+import { demoFetch, DEMO_API_BASE } from "@/demo/api";
 import { useState, useEffect, useRef } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import {
@@ -57,7 +58,7 @@ const CompanyPopup = ({
         try {
             setIsLoadingCompanies(true);
             setError("");
-            const apiHost = process.env.NEXT_PUBLIC_API_HOST;
+            const apiHost = DEMO_API_BASE;
             
             // Build URL with or without search parameter
             let url = `${apiHost}/api/company?limit=50&offset=0&sort_by=updated_at&sort_order=desc`;
@@ -65,7 +66,7 @@ const CompanyPopup = ({
                 url += `&search=${encodeURIComponent(searchTerm)}`;
             }
             
-            const response = await fetch(url);
+            const response = await demoFetch(url);
 
             if (!response.ok) {
                 throw new Error('Failed to fetch companies');

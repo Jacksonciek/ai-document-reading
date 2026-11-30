@@ -1,4 +1,5 @@
 "use client";
+import { demoFetch, DEMO_API_BASE } from "@/demo/api";
 import React, { useState, useEffect } from "react";
 import { Search, X } from "lucide-react";
 import CompanyFilterPopUp from "@/components/companyFilterPopUp";
@@ -22,7 +23,7 @@ const TrackUploadsTable = () => {
   const fetchTasks = async (page = 0) => {
     setIsLoading(true);
     try {
-      const apiHost = process.env.NEXT_PUBLIC_API_HOST;
+      const apiHost = DEMO_API_BASE;
       const limit = TASKS_PER_PAGE;
       const offset = page * TASKS_PER_PAGE;
       let url = `${apiHost}/api/upload/tasks?limit=${limit}&offset=${offset}&sort_by=created_at&sort_order=desc`;
@@ -35,7 +36,7 @@ const TrackUploadsTable = () => {
           .join(",");
         url += `&company_name=${encodeURIComponent(companyNames)}`;
       }
-      const response = await fetch(url);
+      const response = await demoFetch(url);
       const data = await response.json();
       setTasks(data.data || []);
       setTotalCount(data.total_count || (data.data ? data.data.length : 0));
