@@ -1,0 +1,11 @@
+# Static demo of AI Document Reading (no backend, no API keys).
+[build]
+  base = "ai-invoice"
+  command = "npm run build"
+  publish = "out"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# Every route is pre-rendered to <route>/index.html by `next build` (output: "export"),
+# so no SPA catch-all rewrite is needed. Unknown paths get out/404.html.
