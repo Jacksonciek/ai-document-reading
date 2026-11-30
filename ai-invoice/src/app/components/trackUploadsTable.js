@@ -1,5 +1,6 @@
 "use client";
 import { demoFetch, DEMO_API_BASE } from "@/demo/api";
+import { DEMO_CHANGED_EVENT } from "@/demo/store";
 import React, { useState, useEffect } from "react";
 import { Search, X } from "lucide-react";
 import CompanyFilterPopUp from "@/components/companyFilterPopUp";
@@ -18,6 +19,10 @@ const TrackUploadsTable = () => {
 
   useEffect(() => {
     fetchTasks(currentPage);
+    // Demo mode: refresh when a sample is processed on this page.
+    const refresh = () => fetchTasks(currentPage);
+    window.addEventListener(DEMO_CHANGED_EVENT, refresh);
+    return () => window.removeEventListener(DEMO_CHANGED_EVENT, refresh);
   }, [statusFilter, selectedCompanies, currentPage]);
 
   const fetchTasks = async (page = 0) => {

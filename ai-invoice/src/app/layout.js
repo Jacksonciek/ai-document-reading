@@ -1,8 +1,11 @@
 import "./globals.css";
+import DemoBadge from "@/components/demo/DemoBadge";
+import DocumentViewerHost from "@/components/demo/DocumentViewer";
 
 export const metadata = {
-  title: "AI Document Reading",
-  description: "Your intelligent document management system",
+  title: "AI Document Reading (Demo)",
+  description:
+    "Static demo of an AI document reading app for accounting: guided scenarios with pre-computed results. The original version uses the OpenAI API.",
 };
 
 export default function RootLayout({ children }) {
@@ -10,6 +13,8 @@ export default function RootLayout({ children }) {
     <html lang="en">
       <body className="antialiased text-white">
         {children}
+        <DocumentViewerHost />
+        <DemoBadge />
       </body>
     </html>
   );

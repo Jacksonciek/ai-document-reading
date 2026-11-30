@@ -31,6 +31,10 @@ import { useRouter } from "next/navigation";
 import Sidebar from "@/components/sidebar";
 import CompanyPopup from '@/components/companyPopUp';
 import TrackUploadsTable from '@/components/trackUploadsTable';
+import { ScenarioPicker, DemoProcessingSteps, ScenarioResult } from '@/components/demo/ScenarioPanel';
+import { openDocumentViewer } from '@/components/demo/DocumentViewer';
+import { DEMO_NOTE } from '@/components/demo/DemoBadge';
+import { runScenario, ensureScenarioCompany, markScenarioUsed } from '@/demo/scenarios';
 
 export default function UploadInvoice() {
     const router = useRouter();
@@ -55,6 +59,9 @@ export default function UploadInvoice() {
     const [isCompanyPopupOpen, setIsCompanyPopupOpen] = useState(false);
     const [selectedCompanies, setSelectedCompanies] = useState([]);
     const [documentType, setDocumentType] = useState("document");
+    const [activeScenario, setActiveScenario] = useState(null);
+    const progressTimerRef = useRef(null);
+    useEffect(() => () => clearInterval(progressTimerRef.current), []);
 
     useEffect(() => {
         if (selectedCompanies.length > 0) {
@@ -349,38 +356,6 @@ export default function UploadInvoice() {
         }, 6000);
     };
 
-    useEffect(() => {
-        if (searchQuery.trim() === "") {
-            setCompanies([]);
-            return;
-        }
-
-        if (searchTimeoutRef.current) {
-            clearTimeout(searchTimeoutRef.current);
-        }
-
-        searchTimeoutRef.current = setTimeout(async () => {
-            try {
-                setIsLoadingCompanies(true);
-                const apiHost = DEMO_API_BASE;
-                const response = await demoFetch(
-                );
-                const data = await response.json();
-                setCompanies(data.data || []);
-            } catch (error) {
-                console.error("Error fetching companies:", error);
-                setCompanies([]);
-            } finally {
-                setIsLoadingCompanies(false);
-            }
-        }, 500);
-
-        return () => {
-            if (searchTimeoutRef.current) {
-                clearTimeout(searchTimeoutRef.current);
-            }
-        };
-    }, [searchQuery]);
 
     useEffect(() => {
         const handleClickOutside = (event) => {
@@ -410,138 +385,55 @@ export default function UploadInvoice() {
         }, 6000);
     };
 
-    const handleUpload = async () => {
-        if (uploadedFiles.length === 0) {
-            showGeneralError("Please add files to upload");
-            return;
-        }
-        if (!selectedCompany) {
-            showGeneralError("Please select a company before uploading documents");
-            return;
-        }
-
-        if (uploadedFiles.length === 0) {
-            showGeneralError("Please add files to upload");
-            return;
-        }
+    // Demo mode: "uploading" a sample runs its pre-computed AI result.
+    const runDemoScenario = async (scenario) => {
+        if (uploadStatus === "uploading") return;
+        const company = ensureScenarioCompany(scenario);
+        setSelectedCompanies([company]);
+        setActiveScenario(scenario);
+        setProcessedDocuments([]);
+        setErrorMessage("");
+        setUploadedFiles([{
+            id: `${scenario.id}-${Date.now()}`,
+            name: scenario.file.name,
+            size: scenario.file.size,
+            type: scenario.file.name.endsWith(".pdf") ? "pdf" : scenario.file.name.endsWith(".png") ? "image" : "unknown",
+            progress: 0,
+            status: "pending"
+        }]);
         setUploadStatus("uploading");
         setUploadProgress(0);
 
-        try {
-            const formData = new FormData();
-            uploadedFiles.forEach(fileObj => {
-                formData.append("file", fileObj.file);
-            });
-
-            formData.append("company_name", selectedCompany.company_name);
-            const apiHost = DEMO_API_BASE;
-            const apiEndpoint = `${apiHost}/api/upload${documentType === 'bank-reconciliation' ? '/transactions' : ''}`;
-            console.log("Uploading to API:", apiEndpoint);
-
-            const xhr = new XMLHttpRequest();
-
-            xhr.upload.onprogress = (event) => {
-                if (event.lengthComputable) {
-                    const uploadPercent = Math.round((event.loaded / event.total) * 50);
-                    setUploadProgress(uploadPercent);
+        const totalMs = 1600 + scenario.steps.length * 900;
+        const tickMs = 120;
+        await new Promise((resolve) => {
+            let elapsed = 0;
+            clearInterval(progressTimerRef.current);
+            progressTimerRef.current = setInterval(() => {
+                elapsed += tickMs;
+                setUploadProgress(Math.min(98, Math.round((elapsed / totalMs) * 100)));
+                if (elapsed >= totalMs) {
+                    clearInterval(progressTimerRef.current);
+                    resolve();
                 }
-            };
+            }, tickMs);
+        });
 
-            const uploadPromise = new Promise((resolve, reject) => {
-                xhr.open("POST", apiEndpoint, true);
-
-                xhr.timeout = 120000;
-                xhr.ontimeout = () => {
-                    showDynamicIslandError(408, 'Request Timeout', 'Upload timed out. Please try again with smaller files.');
-                    reject(new Error("Request timed out. Please try again."));
-                };
-
-                xhr.upload.onload = () => {
-                    setUploadProgress(50);
-                    const processingInterval = setInterval(() => {
-                        setUploadProgress(prev => {
-                            const newProgress = prev + 2;
-                            if (newProgress >= 98) {
-                                clearInterval(processingInterval);
-                                return 98;
-                            }
-                            return newProgress;
-                        });
-                    }, 500);
-
-                    xhr.processingInterval = processingInterval;
-                };
-
-                xhr.onload = () => {
-                    if (xhr.processingInterval) {
-                        clearInterval(xhr.processingInterval);
-                    }
-
-                    if (xhr.status >= 200 && xhr.status < 300) {
-                        try {
-                            const result = JSON.parse(xhr.responseText);
-                            setUploadProgress(100);
-                            resolve(result);
-                        } catch (error) {
-                            console.error("Error parsing response:", error);
-                            showGeneralError("Invalid response format from server");
-                            reject(new Error("Invalid response format from server"));
-                        }
-                    } else {
-                        if (xhr.status === 413) {
-                            showDynamicIslandError(413, 'Payload Too Large', 'Files too large. Please reduce file size and try again.');
-                        } else if (xhr.status === 415) {
-                            showDynamicIslandError(415, 'Unsupported Media Type', 'Unsupported file format. Only PDF, ZIP, JPG, JPEG, and PNG files are allowed.');
-                        } else if (xhr.status >= 500) {
-                            showDynamicIslandError(xhr.status, xhr.statusText, 'Server error. Please try again later.');
-                        } else {
-                            showDynamicIslandError(xhr.status, xhr.statusText);
-                        }
-                        reject(new Error(`Upload failed with status: ${xhr.status}`));
-                    }
-                };
-
-                xhr.onerror = () => {
-                    if (xhr.processingInterval) {
-                        clearInterval(xhr.processingInterval);
-                    }
-                    showGeneralError("Network error occurred. Please check your connection.");
-                    reject(new Error("Network error occurred. Please check your connection."));
-                };
-
-                xhr.onabort = () => {
-                    if (xhr.processingInterval) {
-                        clearInterval(xhr.processingInterval);
-                    }
-                    showGeneralError("Upload was cancelled");
-                    reject(new Error("Upload was aborted"));
-                };
-                xhr.send(formData);
-            });
-
-            const result = await uploadPromise;
-            console.log("Upload successful:", result);
-
-            if (result.documents && Array.isArray(result.documents)) {
-                setProcessedDocuments(result.documents);
-                console.log("Processed documents:", result.documents);
-            }
-
+        try {
+            const { documents } = runScenario(scenario.id);
+            markScenarioUsed(scenario.id);
+            setProcessedDocuments(documents.map((d) => ({ ...d, invoice_number: d.invoice_number || d.ref_number })));
             setUploadProgress(100);
-            setTimeout(() => {
-                setUploadStatus("success");
-            }, 300);
-
+            setTimeout(() => setUploadStatus("success"), 300);
         } catch (error) {
-            console.error("Upload error:", error);
+            console.error("Demo scenario error:", error);
             setUploadStatus("error");
-
-            if (!navigator.onLine) {
-                showGeneralError("Network error. Please check your internet connection.");
-            } else if (!error.message.includes('status:')) {
-                showGeneralError(error.message || "An error occurred during upload");
-            }
+            showGeneralError(error.message || "Could not run the demo scenario");
         }
+    };
+
+    const handleUpload = () => {
+        if (activeScenario) runDemoScenario(activeScenario);
     };
 
     const DynamicIslandError = () => {
@@ -596,6 +488,7 @@ export default function UploadInvoice() {
     };
 
     const resetUpload = () => {
+        setActiveScenario(null);
         setUploadedFiles([]);
         setUploadStatus("idle");
         setUploadProgress(0);
@@ -617,6 +510,10 @@ export default function UploadInvoice() {
     };
 
     const documentTypeMap = {
+        "SalesInvoice": { route: "/sales-invoice-logs", name: "Sales Invoice" },
+        "PurchaseInvoice": { route: "/purchase-invoice-logs", name: "Purchase Invoice" },
+        "BankStatement": { route: "/bank-statement-logs", name: "Bank Statement" },
+        "Others": { route: "/other-transactions", name: "Other Transaction" },
         "INV": { route: "/invoices", name: "Sales Invoice" },
         "PMT": { route: "/payments", name: "Payment Receipt" },
         "BNK": { route: "/bank-statements", name: "Cash & Bank Statement" },
@@ -706,6 +603,7 @@ export default function UploadInvoice() {
                                         : "Upload your financial documents in excel format for AI processing"
                                     }
                                 </p>
+                                <p className="text-amber-200/80 text-sm mt-2 max-w-2xl">{DEMO_NOTE}</p>
                             </motion.div>
 
                             {/* Switch untuk Document/Bank Reconciliation */}
@@ -816,60 +714,7 @@ export default function UploadInvoice() {
 
                                 </div>
                                 {uploadStatus !== "success" && (
-                                    <motion.div
-                                        ref={dropZoneRef}
-                                        className={`border-2 border-dashed rounded-xl p-8 text-center ${selectedCompany
-                                            ? "border-white/20 cursor-pointer hover:border-[#4665ED]/70"
-                                            : "border-gray-500/50 cursor-not-allowed"
-                                            }`}
-                                        variants={dropZoneVariants}
-                                        animate={isDragging && selectedCompany ? "dragging" : "idle"}
-                                        onClick={selectedCompany ? handleFileButtonClick : null}
-                                    >
-                                        <input
-                                            type="file"
-                                            ref={fileInputRef}
-                                            className="hidden"
-                                            accept=".pdf,.zip,.jpg,.jpeg,.png"
-                                            multiple
-                                            onChange={handleFileChange}
-                                            disabled={!selectedCompany}
-                                        />
-                                        <motion.div
-                                            className="flex flex-col items-center justify-center gap-4"
-                                            initial={{ opacity: 0, y: 20 }}
-                                            animate={{ opacity: 1, y: 0 }}
-                                            transition={{ delay: 0.2 }}
-                                        >
-                                            <motion.div
-                                                className={`p-4 rounded-full ${selectedCompany ? "bg-white/10 hover:bg-white/15" : "bg-gray-500/20"
-                                                    }`}
-                                                whileHover={selectedCompany ? { scale: 1.1, backgroundColor: "rgba(255, 255, 255, 0.15)" } : {}}
-                                            >
-                                                <UploadCloud className={`w-12 h-12 ${selectedCompany ? "text-[#1c7aff]" : "text-gray-500"
-                                                    }`} />
-                                            </motion.div>
-                                            <div>
-                                                <h3 className={`text-xl font-medium mb-2 ${selectedCompany ? "text-white" : "text-gray-500"
-                                                    }`}>
-                                                    {isDragging ? "Drop files here" : "Drag & Drop files here"}
-                                                </h3>
-                                                <p className={`mb-4 ${selectedCompany ? "text-white/60" : "text-gray-500/60"
-                                                    }`}>
-                                                    or click to browse your files
-                                                </p>
-                                                <span className={`text-sm ${selectedCompany ? "text-white/50" : "text-gray-500/50"
-                                                    }`}>
-                                                    Only PDF, ZIP, JPG, JPEG, and PNG files are supported
-                                                </span>
-                                                {!selectedCompany && (
-                                                    <p className="text-rose-400/80 text-sm mt-2">
-                                                        Please select a company first
-                                                    </p>
-                                                )}
-                                            </div>
-                                        </motion.div>
-                                    </motion.div>
+                                    <ScenarioPicker kind="document" onPick={runDemoScenario} disabled={uploadStatus === "uploading"} />
                                 )}
                                 <AnimatePresence>
                                     {errorMessage && (
@@ -1014,7 +859,7 @@ export default function UploadInvoice() {
                                                     {processedDocuments.map((doc, index) => (
                                                         <motion.button
                                                             key={doc.id || index}
-                                                            onClick={() => openCloudUrlInNewTab(doc.cloud_url)}
+                                                            onClick={() => openDocumentViewer({ file: doc.cloud_url, title: activeScenario?.source.title, page: activeScenario?.source.page || 1 })}
                                                             className="w-full p-4 rounded-lg bg-white/10 cursor-pointer hover:bg-white/20 transition-colors border border-white/20 flex items-center justify-between gap-3"
                                                             whileHover={{ scale: 1.02 }}
                                                             whileTap={{ scale: 0.98 }}
@@ -1057,6 +902,7 @@ export default function UploadInvoice() {
                                             </motion.div>
                                         )}
 
+                                        <ScenarioResult scenario={activeScenario} />
                                         <div className="flex flex-wrap justify-center gap-4">
                                             <motion.button
                                                 variants={uploadButtonVariants}
@@ -1081,6 +927,9 @@ export default function UploadInvoice() {
                                             </Link>
                                         </div>
                                     </motion.div>
+                                )}
+                                {uploadStatus === "uploading" && activeScenario && (
+                                    <DemoProcessingSteps steps={activeScenario.steps} progress={uploadProgress} />
                                 )}
                                 {uploadedFiles.length > 0 && uploadStatus === "idle" && (
                                     <motion.div
@@ -1193,52 +1042,7 @@ export default function UploadInvoice() {
                                     </div>
                                 </motion.div>
                                 {uploadStatus !== "success" && (
-                                    <motion.div
-                                        ref={dropZoneRef}
-                                        className={`border-2 border-dashed rounded-xl p-8 text-center ${selectedCompany ? 'border-white/20 cursor-pointer hover:border-[#4665ED]/70' : 'border-gray-500/50 cursor-not-allowed'}`}
-                                        variants={dropZoneVariants}
-                                        animate={isDragging && selectedCompany ? "dragging" : "idle"}
-                                        onClick={selectedCompany ? handleFileButtonClick : null}
-                                    >
-                                        <input
-                                            type="file"
-                                            ref={fileInputRef}
-                                            className="hidden"
-                                            accept=".xlsx,.xls"
-                                            multiple
-                                            onChange={handleFileChange}
-                                            disabled={!selectedCompany}
-                                        />
-                                        <motion.div
-                                            className="flex flex-col items-center justify-center gap-4"
-                                            initial={{ opacity: 0, y: 20 }}
-                                            animate={{ opacity: 1, y: 0 }}
-                                            transition={{ delay: 0.2 }}
-                                        >
-                                            <motion.div
-                                                className="p-4 rounded-full bg-white/10"
-                                                whileHover={{
-                                                    scale: 1.1,
-                                                    backgroundColor: "rgba(255, 255, 255, 0.15)",
-                                                }}
-                                            >
-                                                <UploadCloud className="w-12 h-12 text-[#1c7aff]" />
-                                            </motion.div>
-                                            <div>
-                                                <h3 className="text-xl font-medium text-white mb-2">
-                                                    {isDragging
-                                                        ? "Drop files here"
-                                                        : "Drag & Drop files here"}
-                                                </h3>
-                                                <p className="text-white/60 mb-4">
-                                                    or click to browse your files
-                                                </p>
-                                                <span className="text-sm text-white/50">
-                                                    Only Excel files are supported
-                                                </span>
-                                            </div>
-                                        </motion.div>
-                                    </motion.div>
+                                    <ScenarioPicker kind="transactions" onPick={runDemoScenario} disabled={uploadStatus === "uploading"} />
                                 )}
                                 <AnimatePresence>
                                     {errorMessage && (
@@ -1391,7 +1195,7 @@ export default function UploadInvoice() {
                                                     {processedDocuments.map((doc, index) => (
                                                         <motion.button
                                                             key={doc.id || index}
-                                                            onClick={() => openCloudUrlInNewTab(doc.cloud_url)}
+                                                            onClick={() => openDocumentViewer({ file: doc.cloud_url, title: activeScenario?.source.title, page: activeScenario?.source.page || 1 })}
                                                             className="w-full p-4 rounded-lg bg-white/10 cursor-pointer hover:bg-white/20 transition-colors border border-white/20 flex items-center justify-between gap-3"
                                                             whileHover={{ scale: 1.02 }}
                                                             whileTap={{ scale: 0.98 }}
@@ -1445,6 +1249,7 @@ export default function UploadInvoice() {
                                             </motion.div>
                                         )}
 
+                                        <ScenarioResult scenario={activeScenario} />
                                         <div className="flex flex-wrap justify-center gap-4">
                                             <motion.button
                                                 variants={uploadButtonVariants}
@@ -1469,6 +1274,9 @@ export default function UploadInvoice() {
                     </Link> */}
                                         </div>
                                     </motion.div>
+                                )}
+                                {uploadStatus === "uploading" && activeScenario && (
+                                    <DemoProcessingSteps steps={activeScenario.steps} progress={uploadProgress} />
                                 )}
                                 {uploadedFiles.length > 0 && uploadStatus === "idle" && (
                                     <motion.div
