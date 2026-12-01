@@ -1,7 +1,8 @@
 "use client";
 // Small "Demo mode" label shown on every page, with the reset button.
 import { useState } from "react";
-import { FlaskConical, RotateCcw, X } from "lucide-react";
+import { FlaskConical, RotateCcw, X, HelpCircle } from "lucide-react";
+import { openOnboardingTour } from "./OnboardingTour";
 import { resetDemo } from "@/demo/store";
 import { clearUsedScenarios } from "@/demo/scenarios";
 
@@ -33,6 +34,15 @@ export default function DemoBadge() {
           <p className="mb-3 text-white/60">
             Everything you change here is stored only in this browser. Nothing is sent to a server.
           </p>
+          <button
+            onClick={() => {
+              setOpen(false);
+              openOnboardingTour();
+            }}
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 mr-2 rounded-lg cursor-pointer bg-white/10 hover:bg-white/20 text-white"
+          >
+            <HelpCircle className="w-4 h-4" /> How to use
+          </button>
           <button
             onClick={() => {
               if (window.confirm("Reset the demo? Your uploads, edits and status changes in this browser will be cleared.")) {

@@ -82,7 +82,7 @@ export default function Dashboard() {
             id: Date.now(),
             status: `Error ${statusCode}`,
             detail: errorDetail,
-            timestamp: new Date().toLocaleTimeString()
+            timestamp: new Date().toLocaleTimeString("en-US")
         };
 
         setErrorNotification(notification);
@@ -440,7 +440,7 @@ export default function Dashboard() {
 
     const formatDate = (dateString) => {
         if (!dateString) return <span className="text-red-500 animate-pulse">empty</span>;
-        return new Date(dateString).toLocaleDateString('id-ID', {
+        return new Date(dateString).toLocaleDateString('en-US', {
             day: '2-digit',
             month: 'short',
             year: 'numeric'

@@ -119,7 +119,7 @@ const OtherTransactions = () => {
       id: Date.now(),
       status: `Error ${statusCode}`,
       detail: errorDetail,
-      timestamp: new Date().toLocaleTimeString()
+      timestamp: new Date().toLocaleTimeString("en-US")
     };
 
     setErrorNotification(notification);

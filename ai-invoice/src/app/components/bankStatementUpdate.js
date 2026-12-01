@@ -539,7 +539,7 @@ const BankStatementUpdate = ({
                                 <div className="flex-1">
                                   <div className="flex justify-between">
                                     <span className="text-xs text-gray-300">
-                                      {transaction.date ? new Date(transaction.date).toLocaleDateString() : 'No date'}
+                                      {transaction.date ? new Date(transaction.date).toLocaleDateString("en-US") : 'No date'}
                                     </span>
                                     <div className="flex items-center space-x-1">
                                       <span className="text-xs font-medium text-green-300">

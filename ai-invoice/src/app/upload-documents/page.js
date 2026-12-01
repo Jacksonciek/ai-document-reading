@@ -346,7 +346,7 @@ export default function UploadInvoice() {
             id: Date.now(),
             status: `Error ${statusCode}`,
             detail: errorDetail,
-            timestamp: new Date().toLocaleTimeString()
+            timestamp: new Date().toLocaleTimeString("en-US")
         };
 
         setErrorNotification(notification);
@@ -375,7 +375,7 @@ export default function UploadInvoice() {
             id: Date.now(),
             status: 'Upload Error',
             detail: message,
-            timestamp: new Date().toLocaleTimeString()
+            timestamp: new Date().toLocaleTimeString("en-US")
         };
 
         setErrorNotification(notification);
@@ -606,7 +606,7 @@ export default function UploadInvoice() {
                         animate="visible"
                         variants={containerVariants}
                     >
-                        {/* Versi Dokumen */}
+                        {/* Page header */}
                         <div className="flex flex-col md:flex-row justify-between items-start gap-4 md:gap-8">
                             <motion.div variants={itemVariants} className="flex-shrink-0">
                                 <h1 className="text-3xl font-bold">
@@ -1333,9 +1333,9 @@ export default function UploadInvoice() {
                                             1
                                         </div>
                                         <div>
-                                            <h3 className="text-white text-lg font-medium">Select or drag files</h3>
+                                            <h3 className="text-white text-lg font-medium">Pick a sample document</h3>
                                             <p className="text-white/70 text-md mt-1">
-                                                Choose PDF or ZIP files containing your invoice documents
+                                                Choose one of the prepared samples. The matching company is selected for you
                                             </p>
                                         </div>
                                     </div>
@@ -1344,9 +1344,9 @@ export default function UploadInvoice() {
                                             2
                                         </div>
                                         <div>
-                                            <h3 className="text-white text-lg font-medium">Review your files</h3>
+                                            <h3 className="text-white text-lg font-medium">Watch the AI process it</h3>
                                             <p className="text-white/70 text-md mt-1">
-                                                Confirm the files are correct and click upload
+                                                Follow each step: reading the document, deciding its type, and extracting the fields
                                             </p>
                                         </div>
                                     </div>
@@ -1357,9 +1357,9 @@ export default function UploadInvoice() {
                                             3
                                         </div>
                                         <div>
-                                            <h3 className="text-white text-lg font-medium">AI Processing</h3>
+                                            <h3 className="text-white text-lg font-medium">Check the result</h3>
                                             <p className="text-white/70 text-md mt-1">
-                                                Our AI will analyze and categorize your documents automatically
+                                                Read why the document was classified this way, check the extracted fields, and open the source file
                                             </p>
                                         </div>
                                     </div>
@@ -1368,9 +1368,9 @@ export default function UploadInvoice() {
                                             4
                                         </div>
                                         <div>
-                                            <h3 className="text-white text-lg font-medium">View results</h3>
+                                            <h3 className="text-white text-lg font-medium">Review it in the logs</h3>
                                             <p className="text-white/70 text-md mt-1">
-                                                Access your processed documents in their respective categories by viewing the type of uploaded documents
+                                                Accept, reject or edit the new document in the Documents logs, then see it on the Dashboard and in Excel exports
                                             </p>
                                         </div>
                                     </div>
