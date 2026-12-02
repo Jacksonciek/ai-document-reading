@@ -39,10 +39,26 @@ corrects it before it counts.
 
 ## Demo flow (step by step)
 
-### 0. Welcome guide
-On the first visit, a short guide walks through how to use the app
-(Next / Back / Skip). It can be reopened later from the **Demo mode** badge in
-the bottom-left corner, using **How to use**.
+### 0. Guided tour
+On the first visit, a 10-step guided tour starts automatically. Each **Next**
+opens the page being explained and spotlights the part it talks about, with a
+short explanation next to it:
+
+1. welcome
+2. sample cards (Upload page)
+3. Document / Bank Reconciliation tabs
+4. the AI result and **View source**
+5. Accept / Reject in the Sales Invoice logs
+6. a log row: details, and edit-and-resubmit
+7. Dashboard totals
+8. Export options
+9. Companies
+10. the **Demo mode** badge
+
+You can use Back, Skip or the arrow keys. The animated **Demo mode** badge in
+the bottom-left corner replays the tour (**How to use**) and resets the demo.
+Every page shows the headline "AI Document Reading | Jacksonciek" and the
+copyright footer.
 
 ### 1. Pick a sample document (Upload page)
 The home page is the Upload page. It has two tabs:
