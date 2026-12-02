@@ -14,6 +14,9 @@ export default function RootLayout({ children }) {
     <html lang="en">
       <body className="antialiased text-white">
         {children}
+        <footer className="relative z-10 px-4 pt-6 pb-16 sm:pb-6 text-center text-xs text-white/50 font-sans">
+          © 2026 Jackson Lawrence. All rights reserved. Licensed for viewing only. No use without written permission.
+        </footer>
         <DocumentViewerHost />
         <DemoBadge />
         <OnboardingTour />

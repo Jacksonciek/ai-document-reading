@@ -525,7 +525,7 @@ export default function Dashboard() {
                                         className="text-xl sm:text-2xl font-sans font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#4665ED] to-white"
                                         whileHover={{ scale: 1.05 }}
                                     >
-                                        AI Document Reading
+                                        AI Document Reading | Jacksonciek
                                     </motion.span>
                                 </Link>
                             </div>

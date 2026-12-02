@@ -30,7 +30,7 @@ export function ScenarioPicker({ kind, onPick, disabled }) {
   const allUsed = unused.length === 0;
 
   return (
-    <div className="border-2 border-dashed border-white/20 rounded-xl p-6 sm:p-8">
+    <div data-tour="scenario-picker" className="border-2 border-dashed border-white/20 rounded-xl p-6 sm:p-8">
       <div className="flex flex-col items-center text-center gap-2 mb-5">
         <div className="p-3 rounded-full bg-white/10">
           <Sparkles className="w-8 h-8 text-[#1c7aff]" />
