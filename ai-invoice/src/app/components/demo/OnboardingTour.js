@@ -1,5 +1,5 @@
 "use client";
-// Guided tour: shown on a visitor's first visit, reopened with openOnboardingTour().
+// Guided tour: shown on every page load (and refresh), reopened with openOnboardingTour().
 // Each step navigates to its page, spotlights the part of the page it explains,
 // and places the explanation card next to it.
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
@@ -7,8 +7,6 @@ import { usePathname, useRouter } from "next/navigation";
 import { AnimatePresence, motion } from "framer-motion";
 import { X } from "lucide-react";
 
-const SEEN_KEY = "ai-document-reading-tour-seen";
-const STATE_KEY = "ai-document-reading-tour-step";
 const OPEN_EVENT = "demo-open-tour";
 
 export function openOnboardingTour() {
@@ -91,23 +89,6 @@ const STEPS = [
 const PAD = 8;
 const CARD_W = 360;
 
-function readStep() {
-  try {
-    const raw = window.sessionStorage.getItem(STATE_KEY);
-    return raw === null ? null : Number(raw);
-  } catch {
-    return null;
-  }
-}
-function writeStep(step) {
-  try {
-    if (step === null) window.sessionStorage.removeItem(STATE_KEY);
-    else window.sessionStorage.setItem(STATE_KEY, String(step));
-  } catch {
-    // ignore
-  }
-}
-
 export default function OnboardingTour() {
   const router = useRouter();
   const pathname = usePathname();
@@ -122,32 +103,19 @@ export default function OnboardingTour() {
     if (cardRef.current) setCardH(cardRef.current.offsetHeight);
   });
 
-  // Start on the first visit, or resume after a reload in the middle of the tour.
+  // Start the tour on every full page load (first visit and every refresh).
+  // Moving between pages inside the app keeps the root layout mounted, so the
+  // tour is not restarted while the visitor follows it.
   useEffect(() => {
-    const resume = readStep();
-    let seen = false;
-    try {
-      seen = !!window.localStorage.getItem(SEEN_KEY);
-    } catch {
-      // ignore
-    }
-    if (resume !== null) setStep(resume);
-    else if (!seen) setStep(0);
+    setStep(0);
     const onOpen = () => setStep(0);
     window.addEventListener(OPEN_EVENT, onOpen);
     return () => window.removeEventListener(OPEN_EVENT, onOpen);
   }, []);
 
-  useEffect(() => writeStep(step), [step]);
-
   const close = useCallback(() => {
     setStep(null);
     setRect(null);
-    try {
-      window.localStorage.setItem(SEEN_KEY, "1");
-    } catch {
-      // ignore
-    }
   }, []);
 
   const current = step === null ? null : STEPS[step];

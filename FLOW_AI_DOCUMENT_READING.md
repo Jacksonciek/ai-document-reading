@@ -40,7 +40,7 @@ corrects it before it counts.
 ## Demo flow (step by step)
 
 ### 0. Guided tour
-On the first visit, a 10-step guided tour starts automatically. Each **Next**
+Every time the site is opened or refreshed, a 10-step guided tour starts automatically. Each **Next**
 opens the page being explained and spotlights the part it talks about, with a
 short explanation next to it:
 
@@ -157,5 +157,5 @@ which restores the original sample data.
 - Human-in-the-loop review: accept, reject, and correct-and-resubmit.
 - Bank reconciliation: bank mutations matched to invoice references.
 - Dashboard analytics and Excel reporting.
-- Guided, interactive public demo with a first-visit walkthrough and
-  source-document viewer. No sign-up or API key needed.
+- Guided, interactive public demo with a page-by-page guided tour on every visit and
+  a source-document viewer. No sign-up or API key needed.
